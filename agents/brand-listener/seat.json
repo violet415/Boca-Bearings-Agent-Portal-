@@ -1,0 +1,19 @@
+{
+  "slug": "brand-listener",
+  "name": "Brand Listener Agent",
+  "ninetySeatId": "58e2697fd031f7000f6c9744",
+  "ninetyResponsibilities": [
+    "Brand Mention Monitoring",
+    "Sentiment Analysis & Risk Flagging",
+    "Competitive Share of Voice",
+    "Brand Health Reporting",
+    "Data Integrity & Insight Quality"
+  ],
+  "schedule": "Weekdays 6:13 AM ET",
+  "color": "#0891b2",
+  "kpis": [
+    { "key": "days_run", "title": "Brand Listener - Days Run", "ninetyKpiId": "6b1c5df4956d59718b01a9a7", "goal": ">= 5", "weekly": "count of weekdays with a successful run" },
+    { "key": "mentions_tracked", "title": "Brand Listener - Boca Mentions Tracked", "ninetyKpiId": "6b1c5f36d3558d6f3eac2c49", "goal": ">= 3", "weekly": "sum of new Boca mentions found" },
+    { "key": "negative_mentions", "title": "Brand Listener - Negative Mentions Found", "ninetyKpiId": "6b1c5f5fd3558d6f3eac2f85", "goal": "<= 0", "weekly": "sum of new negative Boca mentions found" }
+  ]
+}

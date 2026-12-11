@@ -16,6 +16,12 @@ Provides a unified view of all seven Boca Bearings AI marketing agents, their ac
 | Designer | Canva graphics, video/motion assets |
 | PPC Specialist | Google Ads & Bing Ads analysis, optimization, reporting |
 
+## Agent Ops (Dec 2026)
+
+The marketing agents now match the three AI seats under MARKETING on the Ninety Accountability Chart. Each seat has a folder in `agents/` with its daily playbook. Every weekday it runs as a scheduled Claude task, logs to `data/runs/`, and writes its week-to-date score to Ninety (Marketing scorecard → "AI Agents" group). See **[AGENT_OPS.md](AGENT_OPS.md)**.
+
+The older agent definitions (Content, SEO, Publisher, Vendor, Brand Listener, Designer, PPC) are in `agents/_archive/` for reference.
+
 ## Pages
 
 - **Dashboard** — KPI overview, agent status, alerts feed, action steps

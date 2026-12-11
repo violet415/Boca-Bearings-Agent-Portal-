@@ -1,0 +1,19 @@
+{
+  "slug": "content-creation-publication",
+  "name": "Content Creation & Publication",
+  "ninetySeatId": "6605883f51ba050012e6f140",
+  "ninetyResponsibilities": [
+    "Content Creation & Publication",
+    "Audience-Specific Messaging",
+    "Content Calendar Execution",
+    "Brand Consistency",
+    "Content Performance"
+  ],
+  "schedule": "Weekdays 7:07 AM ET",
+  "color": "#c026d3",
+  "kpis": [
+    { "key": "days_run", "title": "Content Creation & Publication - Days Run", "ninetyKpiId": "6b1c5f77d3558d6f3eac309b", "goal": ">= 5", "weekly": "count of weekdays with a successful run" },
+    { "key": "drafts_ready", "title": "Content Creation & Publication - Drafts Ready", "ninetyKpiId": "6b1c5f8f64e84cfdce8e33da", "goal": ">= 5", "weekly": "sum of drafts delivered for review" },
+    { "key": "posts_scheduled", "title": "Content Creation & Publication - Posts Scheduled", "ninetyKpiId": "6b1c5fab956d59718b01c924", "goal": ">= 5", "weekly": "Buffer posts sent or scheduled with a due time inside this Mon-Sun week (a snapshot, not a sum)" }
+  ]
+}

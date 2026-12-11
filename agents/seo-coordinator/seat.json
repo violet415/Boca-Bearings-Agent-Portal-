@@ -1,0 +1,19 @@
+{
+  "slug": "seo-coordinator",
+  "name": "SEO Coordinator",
+  "ninetySeatId": "6a6cb8681b165ac70be7821b",
+  "ninetyResponsibilities": [
+    "Organic Search Growth",
+    "On-Page SEO & Keyword Strategy",
+    "AI Search Visibility",
+    "Vendor Coordination (Stepforth)",
+    "Search Performance Reporting"
+  ],
+  "schedule": "Weekdays 6:41 AM ET",
+  "color": "#2563eb",
+  "kpis": [
+    { "key": "days_run", "title": "SEO Coordinator - Days Run", "ninetyKpiId": "6b1c5fc6956d59718b01cb4d", "goal": ">= 5", "weekly": "count of weekdays with a successful run" },
+    { "key": "fixes_proposed", "title": "SEO Coordinator - Fixes Proposed", "ninetyKpiId": "6b1c5fe1d3558d6f3eac3abb", "goal": ">= 5", "weekly": "sum of specific page fixes proposed" },
+    { "key": "pages_audited", "title": "SEO Coordinator - Pages Audited", "ninetyKpiId": "6b1c5ff1d3558d6f3eac3bec", "goal": ">= 5", "weekly": "sum of pages checked" }
+  ]
+}
