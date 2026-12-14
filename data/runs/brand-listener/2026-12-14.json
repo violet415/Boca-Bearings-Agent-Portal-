@@ -15,5 +15,5 @@
   ],
   "sources": ["WebSearch", "WebFetch", "reddit.com (via search)", "rctech.net", "bassresource.com", "bdoutdoors.com", "tigerdroppings.com", "cyclingindustry.news"],
   "errors": ["Coverage note: web search returned no date-filtered results; no result was dated inside the Fri Dec 11–Mon Dec 14 window, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon reviews.", "add_repo tool was not available in this session; used the repo already cloned in the working directory."],
-  "ninetySynced": false
+  "ninetySynced": true
 }
