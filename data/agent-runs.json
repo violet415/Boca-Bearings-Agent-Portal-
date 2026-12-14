@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-14T11:14:12Z",
+  "updatedAt": "2026-12-14T11:47:47Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-14",
+      "ranAt": "2026-12-14T11:47:47Z",
+      "status": "partial",
+      "headline": "Live pages unreachable (site blocked by this session's network allowlist), so 0 pages audited; 6 site-level fixes proposed from search-index and HubSpot evidence (duplicate titles, duplicate URL paths, /home and non-www duplicates).",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 6
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 6
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": false,
+      "file": "data/runs/seo-coordinator/2026-12-14.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",

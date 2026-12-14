@@ -1,0 +1,84 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-14",
+  "ranAt": "2026-12-14T11:47:47Z",
+  "status": "partial",
+  "headline": "Live pages unreachable (site blocked by this session's network allowlist), so 0 pages audited; 6 site-level fixes proposed from search-index and HubSpot evidence (duplicate titles, duplicate URL paths, /home and non-www duplicates).",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 6
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 6
+  },
+  "needsViolet": [
+    "Allow www.bocabearings.com in Claude's network settings (Settings > Capabilities, or ask an org admin) so the agent can read live pages; today every fetch was refused",
+    "Reconnect HubSpot with the marketing.aeo.read permission so AI search visibility (AEO) can be reported on Mondays",
+    "Ask Stepforth: do the parameterized make/model URLs (e.g. ?ItemMakes=...&ItemModels=...) have canonical tags, and are /home, non-www and /products/bearingapps/ vs /products/bearing-applications/ 301-redirected?"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "bocabearings.com (sitewide): 301-redirect non-www to www",
+      "url": "https://bocabearings.com/products",
+      "why": "Non-www /products logged 5,933 views at 100% bounce in the last 30 days, separate from the www page; looks like a duplicate host splitting signals"
+    },
+    {
+      "type": "fix",
+      "title": "/home: 301-redirect to / (or canonical to /)",
+      "url": "https://www.bocabearings.com/home",
+      "why": "Duplicate of the homepage: 2,492 views at 98% bounce in the last 30 days"
+    },
+    {
+      "type": "fix",
+      "title": "Fishing Reel Bearings: canonical make/model filter URLs to the base page, or give each a model-specific title",
+      "url": "https://www.bocabearings.com/products/bearingapps/fishing-reel-bearings",
+      "why": "Many filter URLs (Shimano, Avet, Raven...) are indexed with the identical title 'Fishing Reel Bearings by Boca Bearings :: Ceramic Bearing Specialists'"
+    },
+    {
+      "type": "fix",
+      "title": "RC Engine Bearings: canonical make/model filter URLs, or give each an engine-specific title",
+      "url": "https://www.bocabearings.com/products/bearingapps/rc-engine-bearings",
+      "why": "Indexed filter URLs (Traxxas, Trinity, Super Tigre...) all share one title, so they compete with each other"
+    },
+    {
+      "type": "fix",
+      "title": "/products/bearingapps/ vs /products/bearing-applications/: pick one path and 301 the other",
+      "url": "https://www.bocabearings.com/products/bearing-applications/fishing-reel-bearings",
+      "why": "The same application pages are indexed under two URL paths"
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic Hybrid Series pages: make titles unique per category (e.g. 'Radial Ceramic Hybrid Bearings')",
+      "url": "https://www.bocabearings.com/products/bearing-and-ball-types/radial-bearings/ceramic-hybrid-series",
+      "why": "Radial, double-row, self-aligning and dental-tool series pages share the title 'Ceramic Hybrid Series by Boca Bearings'"
+    },
+    {
+      "type": "metric",
+      "title": "Last week (Dec 7-13) site page views: 11,157; top pages: /search 1,418, / 1,111, /dimension-search 578, checkout 365, /model-search 361, fishing-reel-bearings 317",
+      "url": "https://www.bocabearings.com/",
+      "why": "Monday HubSpot content analytics pull"
+    },
+    {
+      "type": "metric",
+      "title": "AI search visibility (AEO): not available (HubSpot permission missing)",
+      "url": "https://www.bocabearings.com/",
+      "why": "Monday HubSpot AEO pull"
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report",
+    "WebSearch (site:bocabearings.com)"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch returned client_error/permission-timeout and the shell proxy refused www.bocabearings.com (HTTP 403, host not on the network allowlist). pages_audited=0; no title/meta/H1/alt/schema checks done. The fixes come from indexed titles/URLs and HubSpot analytics, not page reads.",
+    "HubSpot get_aeo_metrics: missing marketing.aeo.read permission, so AEO is not available.",
+    "Page selection: first SEO run, no prior logs. Targeted the top content pages by 30-day views (home, fishing reel, RC engine); none could be read.",
+    "Ask_JR not used: no spec copy was proposed today."
+  ],
+  "ninetySynced": false
+}
