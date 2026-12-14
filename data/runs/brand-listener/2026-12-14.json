@@ -1,0 +1,19 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-14",
+  "ranAt": "2026-12-14T11:14:12Z",
+  "status": "ok",
+  "headline": "No new Boca mentions found since Fri Dec 11; no notable competitor moves. Week in review: first logged run, so no prior-week baseline yet.",
+  "kpis": { "days_run": 1, "mentions_tracked": 0, "negative_mentions": 0 },
+  "weekToDate": { "days_run": 1, "mentions_tracked": 0, "negative_mentions": 0 },
+  "needsViolet": [],
+  "items": [
+    { "type": "week-in-review", "title": "Mentions by channel last week: not available (no run logs before 2026-12-14). Overall tone: n/a. Top competitor move: none found in window. Suggested action: the public web footprint is mostly old fishing-reel forum threads (BassResource, BD Outdoors, 2Cool); refresh Boca's presence in active RC/FPV communities with a current how-to or build post." },
+    { "type": "competitor", "title": "CeramicSpeed: only items found were from Jul–Aug 2026 (Friction Facts acquisition, new HQ, pulley launches); nothing new in the Dec 11–14 window.", "url": "https://cyclingindustry.news/ceramicspeed-acquires-u-s-test-lab-friction-facts/" },
+    { "type": "note", "title": "Older threads surfaced (not counted as new): tigerdroppings Boca sale thread from 2020–21, mixed/skeptical tone.", "url": "https://www.tigerdroppings.com/rant/outdoor/boca-bearings-sale/94196168/" }
+  ],
+  "sources": ["WebSearch", "WebFetch", "reddit.com (via search)", "rctech.net", "bassresource.com", "bdoutdoors.com", "tigerdroppings.com", "cyclingindustry.news"],
+  "errors": ["Coverage note: web search returned no date-filtered results; no result was dated inside the Fri Dec 11–Mon Dec 14 window, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon reviews.", "add_repo tool was not available in this session; used the repo already cloned in the working directory."],
+  "ninetySynced": false
+}

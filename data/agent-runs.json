@@ -1,1 +1,26 @@
-{"updatedAt": null, "runs": []}
+{
+  "updatedAt": "2026-12-14T11:14:12Z",
+  "runs": [
+    {
+      "seat": "brand-listener",
+      "seatName": "Brand Listener Agent",
+      "date": "2026-12-14",
+      "ranAt": "2026-12-14T11:14:12Z",
+      "status": "ok",
+      "headline": "No new Boca mentions found since Fri Dec 11; no notable competitor moves. Week in review: first logged run, so no prior-week baseline yet.",
+      "kpis": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "needsVioletCount": 0,
+      "ninetySynced": false,
+      "file": "data/runs/brand-listener/2026-12-14.json"
+    }
+  ]
+}
