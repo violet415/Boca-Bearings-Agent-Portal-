@@ -1,0 +1,64 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-14",
+  "ranAt": "2026-12-14T12:10:01Z",
+  "status": "ok",
+  "headline": "Buffer queue is empty for Facebook, LinkedIn and X all week (0 posts scheduled Dec 14-20); 3 drafts ready. Last week: 1 Buffer post sent (7 reactions, 1 comment); HubSpot email 30-day open rate 4.5% excl. bots, 0 clicks.",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 0
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 0
+  },
+  "needsViolet": [
+    "Buffer queue empty: nothing scheduled on Facebook, LinkedIn or X for any weekday Dec 14-18",
+    "Facebook 'Spring tune-up' Buffer draft (dated Mar 30, 2027) links to a food-processing blog post, which is off-topic for retail Facebook; swap the link",
+    "Confirm holiday ship-by cutoff and office closure dates so the [check] spots in today's drafts can be filled"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "Holiday gift idea for anglers: ceramic hybrid reel bearing upgrade",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Year-end stock-up before the holiday shutdown (B2B)",
+      "channel": "linkedin"
+    },
+    {
+      "type": "draft",
+      "title": "Blog outline: Year-end maintenance shutdown bearing checklist for plant teams",
+      "channel": "blog"
+    },
+    {
+      "type": "queue",
+      "title": "Next 7 days: 0 scheduled posts on all 6 channels; 16+ Buffer drafts dated Mar 2027 sit unscheduled as drafts"
+    },
+    {
+      "type": "metric",
+      "title": "Buffer Dec 7-13: 1 post sent, 7 reactions, 1 comment"
+    },
+    {
+      "type": "metric",
+      "title": "HubSpot marketing email, Nov 14-Dec 13: 2 emails sent to 22 recipients each; open rate 4.5% excl. bots (13.6% incl.), 0 clicks"
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "HubSpot marketing email analytics",
+    "Ask_JR product catalog",
+    "Canva design search",
+    "data/runs/brand-listener/2026-12-14.json",
+    "data/runs/seo-coordinator/2026-12-14.json"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": true
+}

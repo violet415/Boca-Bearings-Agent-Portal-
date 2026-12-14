@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-14T11:47:47Z",
+  "updatedAt": "2026-12-14T12:10:01Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-14",
+      "ranAt": "2026-12-14T12:10:01Z",
+      "status": "ok",
+      "headline": "Buffer queue is empty for Facebook, LinkedIn and X all week (0 posts scheduled Dec 14-20); 3 drafts ready. Last week: 1 Buffer post sent (7 reactions, 1 comment); HubSpot email 30-day open rate 4.5% excl. bots, 0 clicks.",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 0
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 0
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-14.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
