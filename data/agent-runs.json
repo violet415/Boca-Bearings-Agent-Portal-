@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-15T11:14:07Z",
+  "updatedAt": "2026-12-15T11:47:31Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-15",
+      "ranAt": "2026-12-15T11:47:31Z",
+      "status": "partial",
+      "headline": "Live pages still unreachable (site refuses fetches; shell host blocked), so 0 pages audited; 6 new fixes proposed from search-index and HubSpot evidence (404 traffic, /bearingballtypes duplicate path, RC car/bicycle filter-URL duplicates, legacy /parts/Reel-Bearings/).",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 6
+      },
+      "weekToDate": {
+        "days_run": 2,
+        "pages_audited": 0,
+        "fixes_proposed": 12
+      },
+      "needsVioletCount": 2,
+      "ninetySynced": true,
+      "file": "data/runs/seo-coordinator/2026-12-15.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",

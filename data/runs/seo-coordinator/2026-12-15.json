@@ -1,0 +1,71 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-15",
+  "ranAt": "2026-12-15T11:47:31Z",
+  "status": "partial",
+  "headline": "Live pages still unreachable (site refuses fetches; shell host blocked), so 0 pages audited; 6 new fixes proposed from search-index and HubSpot evidence (404 traffic, /bearingballtypes duplicate path, RC car/bicycle filter-URL duplicates, legacy /parts/Reel-Bearings/).",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 6
+  },
+  "weekToDate": {
+    "days_run": 2,
+    "pages_audited": 0,
+    "fixes_proposed": 12
+  },
+  "needsViolet": [
+    "Still blocked: allow www.bocabearings.com in Claude's network settings (Organization settings > Capabilities) so the agent can read live pages. WebFetch also got client errors from the site itself, so a bot/firewall rule on the site may need an exception too",
+    "Ask Stepforth: which inbound URLs land on /404 (HubSpot shows ~43.5K /404 views in its content report) and can the top ones be 301-redirected? Also: are sortby/sortorder/searchSize/PageNum parameter URLs canonicalized?"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "/404: find the top URLs that land on the 404 page and 301 each to its closest live page",
+      "url": "https://www.bocabearings.com/404",
+      "why": "HubSpot content report lists /404 among the top 13 pages (43,502 views), so real visitors and link equity are hitting dead URLs"
+    },
+    {
+      "type": "fix",
+      "title": "/products/bearingballtypes/: 301 to /products/bearing-and-ball-types/ (and child pages)",
+      "url": "https://www.bocabearings.com/products/bearingballtypes",
+      "why": "Both paths get traffic in HubSpot (e.g. /bearingballtypes 39,004 vs /bearing-and-ball-types 59,489 views), so the same category is split across two URLs"
+    },
+    {
+      "type": "fix",
+      "title": "RC Car & Truck Bearings: canonical make/model filter URLs to the base page, or give each a model-specific title",
+      "url": "https://www.bocabearings.com/products/bearing-applications/rc-car-truck-bearings",
+      "why": "Many filter URLs (Traxxas Slash, Team Associated SC5M, Tamiya...) are indexed with the identical title 'RC Car & Truck Bearings by Boca Bearings :: Ceramic Bearing Specialists'"
+    },
+    {
+      "type": "fix",
+      "title": "Bicycle Bearings: canonical make/model and sort/searchSize parameter URLs to the base page",
+      "url": "https://www.bocabearings.com/products/bearing-applications/bicycle-bearings",
+      "why": "Indexed variants with ItemMakes, sortby/sortorder and searchSize parameters all share one title and compete with the main page"
+    },
+    {
+      "type": "fix",
+      "title": "/parts/Reel-Bearings/: 301 to the Fishing Reel Bearings page if this is a legacy URL [check]",
+      "url": "https://www.bocabearings.com/parts/Reel-Bearings/",
+      "why": "Indexed separately as 'Reel Bearings at Boca Bearings', a likely duplicate of the main fishing reel page"
+    },
+    {
+      "type": "fix",
+      "title": "Bicycle 'Manufacturer/Model By Series': retitle to e.g. 'Bicycle Bearings by Manufacturer & Model | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingapps/bicycle-bearings/manufacturer-model-by-series",
+      "why": "Indexed title 'Manufacturer/Model By Series by Boca Bearings' never says 'bicycle', the keyword buyers search"
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report",
+    "WebSearch (bocabearings.com)"
+  ],
+  "errors": [
+    "Live page reads failed again: WebFetch returned client_error from the site for 4 bocabearings.com URLs (fishing reel, RC car & truck, bicycle, /parts/Reel-Bearings/), and the shell proxy refused www.bocabearings.com (HTTP 403, host not on the network allowlist). pages_audited=0; no title/meta/H1/alt/schema checks done. Fixes come from indexed titles/URLs and HubSpot analytics, not page reads.",
+    "Page selection: Monday's targets (home, fishing reel, RC engine) were never actually audited, so today's picks were the next-highest-view application pages (fishing reel, RC car & truck, bicycle); none could be read. Fixes avoid repeating Monday's 6.",
+    "HubSpot content report was called without dates; it returned large totals (5.86M views across 56K rows), so the reporting window is unclear. View counts above are as returned, not weekly figures.",
+    "Ask_JR not used: no spec copy was proposed today."
+  ],
+  "ninetySynced": true
+}
