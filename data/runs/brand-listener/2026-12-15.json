@@ -1,0 +1,52 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-15",
+  "ranAt": "2026-12-15T11:14:07Z",
+  "status": "ok",
+  "headline": "No new Boca mentions found in the last 24h (Dec 14\u201315); no notable new competitor moves surfaced.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 2,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Searches across Reddit, YouTube, RC forums (RCTech, RCGroups, Endless Sphere) and the web returned only older Boca threads and directory listings; nothing dated in the window."
+    },
+    {
+      "type": "note",
+      "title": "Older press-release page surfaced (not counted as new; page could not be opened to confirm date): Boca expanded industrial lineup.",
+      "url": "https://www.streetinsider.com/Press+Releases/Boca+Bearings+Boosts+Machine+Tool+Performance+with+Expanded+Industrial+Lineup/26089571.html"
+    },
+    {
+      "type": "competitor",
+      "title": "CeramicSpeed / VXB / Enduro: only evergreen product and blog pages surfaced; no launch or promo dated Dec 14\u201315.",
+      "url": "https://vxb.com/blogs/news/hybrid-ceramic-bearings-speed-durability"
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "WebFetch",
+    "bassresource.com",
+    "rctech.net",
+    "redrc.net",
+    "liverc.com",
+    "vxb.com",
+    "ceramicspeed.com",
+    "cyclingnews.com"
+  ],
+  "errors": [
+    "Coverage note: web search has no date filter and returned nothing dated inside the Dec 14\u201315 window, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon/Google reviews.",
+    "streetinsider.com press-release page failed to load (client_error); not counted.",
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": false
+}
