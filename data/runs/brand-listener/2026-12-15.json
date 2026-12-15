@@ -48,5 +48,5 @@
     "streetinsider.com press-release page failed to load (client_error); not counted.",
     "add_repo tool was not available in this session; used the repo already cloned in the working directory."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
