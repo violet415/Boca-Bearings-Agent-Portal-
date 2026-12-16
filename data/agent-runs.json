@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-16T11:48:47Z",
+  "updatedAt": "2026-12-16T12:10:58Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-16",
+      "ranAt": "2026-12-16T12:10:58Z",
+      "status": "ok",
+      "headline": "Buffer has nothing scheduled Dec 16-22 on any channel; 2 posts went out Dec 14 (LinkedIn + Facebook team welcome), so this week's count is 2. 3 drafts ready (LinkedIn Dimension Search, X saltwater reel care, newsletter stainless grades).",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 2
+      },
+      "weekToDate": {
+        "days_run": 3,
+        "drafts_ready": 8,
+        "posts_scheduled": 2
+      },
+      "needsVioletCount": 2,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-16.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
@@ -28,7 +49,7 @@
       "date": "2026-12-16",
       "ranAt": "2026-12-16T11:13:52Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 15\u201316); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 15–16); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -91,7 +112,7 @@
       "date": "2026-12-15",
       "ranAt": "2026-12-15T11:14:07Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 14\u201315); no notable new competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 14–15); no notable new competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,

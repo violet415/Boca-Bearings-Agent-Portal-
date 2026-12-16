@@ -1,0 +1,58 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-16",
+  "ranAt": "2026-12-16T12:10:58Z",
+  "status": "ok",
+  "headline": "Buffer has nothing scheduled Dec 16-22 on any channel; 2 posts went out Dec 14 (LinkedIn + Facebook team welcome), so this week's count is 2. 3 drafts ready (LinkedIn Dimension Search, X saltwater reel care, newsletter stainless grades).",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 2
+  },
+  "weekToDate": {
+    "days_run": 3,
+    "drafts_ready": 8,
+    "posts_scheduled": 2
+  },
+  "needsViolet": [
+    "Buffer queue empty for the 3rd day: nothing scheduled on Facebook, LinkedIn or X for any weekday Dec 16-22; 8 drafts this week are waiting for review",
+    "Fill the [check] spots in today's newsletter draft (which Boca series use 304 vs 316 stainless) and confirm the fishing reel link in the X draft"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "Worn-off part number? Find the bearing by ID, OD and width with Dimension Search",
+      "channel": "linkedin"
+    },
+    {
+      "type": "draft",
+      "title": "Saltwater reel care: rinse, then upgrade to corrosion-resistant bearings",
+      "channel": "twitter"
+    },
+    {
+      "type": "draft",
+      "title": "Newsletter section: 440C, 304 or 316? Picking the right stainless bearing",
+      "channel": "newsletter"
+    },
+    {
+      "type": "queue",
+      "title": "Next 7 days: 0 scheduled posts on all 6 channels. 2 posts sent Dec 14 (LinkedIn, Facebook; posted directly on the networks). Unscheduled Buffer drafts are dated Jan-Mar 2027"
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "Ask_JR product catalog",
+    "Canva design search",
+    "data/runs/brand-listener/2026-12-16.json",
+    "data/runs/seo-coordinator/2026-12-16.json"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory.",
+    "Correction: Mon/Tue logs reported posts_scheduled 0; Buffer now shows 2 posts sent Dec 14 (posted natively on LinkedIn and Facebook), so the week snapshot is 2.",
+    "Buffer list_posts returns nothing when filtering by dueAt or by several statuses at once; counted with single-status queries instead.",
+    "Ask_JR returned no stainless-material matches, so the newsletter draft carries [check] instead of series details.",
+    "Asana connector failed to connect (not needed for this run)."
+  ],
+  "ninetySynced": true
+}
