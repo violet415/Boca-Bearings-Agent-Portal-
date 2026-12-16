@@ -1,0 +1,58 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-16",
+  "ranAt": "2026-12-16T11:13:52Z",
+  "status": "ok",
+  "headline": "No new Boca mentions found in the last 24h (Dec 15–16); no dated competitor moves surfaced.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 3,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Searches across Reddit, YouTube, RC forums (RCGroups, RCTech, Endless Sphere), news and the web returned only older Boca forum threads, directory listings and past press releases; nothing dated in the window."
+    },
+    {
+      "type": "note",
+      "title": "Undated Boca press release surfaced (not counted as new; page could not be opened to confirm date): mounted unit line with solid lubrication.",
+      "url": "https://www.prweb.com/releases/boca-bearing-company-expands-mounted-unit-line-with-solid-lubrication-for-maintenance-free-performance-302880597.html"
+    },
+    {
+      "type": "competitor",
+      "title": "VXB: third-party coupon sites list a 'December 2026' coupon (up to 10% off); not confirmed on vxb.com, page failed to load.",
+      "url": "https://vxb.valuecom.com/"
+    },
+    {
+      "type": "competitor",
+      "title": "CeramicSpeed / Enduro / Bones: only items from earlier in 2026 surfaced (Jul–Aug CeramicSpeed news); nothing new dated Dec 15–16.",
+      "url": "https://cyclingindustry.news/ceramic-speed-adds-outboard-headset-and-oversize-3d-printed-ti-pulley-wheels/"
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "WebFetch",
+    "bassresource.com",
+    "rcuniverse.com",
+    "liverc.com",
+    "redrc.net",
+    "prweb.com",
+    "vxb.com",
+    "cyclingindustry.news",
+    "bikeradar.com"
+  ],
+  "errors": [
+    "Coverage note: web search has no date filter and returned nothing dated inside the Dec 15–16 window, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon/Google reviews.",
+    "prweb.com and vxb.valuecom.com pages failed to load (client_error); not counted.",
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": false
+}
