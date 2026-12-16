@@ -1,0 +1,74 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-16",
+  "ranAt": "2026-12-16T11:48:47Z",
+  "status": "partial",
+  "headline": "2 stainless-steel guide pages partly audited from stored copies (site still blocks live reads); 6 fixes, led by two pages competing under the same 'Stainless Steel Bearings' title.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 2,
+    "fixes_proposed": 6
+  },
+  "weekToDate": {
+    "days_run": 3,
+    "pages_audited": 2,
+    "fixes_proposed": 18
+  },
+  "needsViolet": [
+    "Still blocked: live bocabearings.com pages fail for WebFetch (site-side client error) and the shell proxy (host not allowlisted). To get full audits, allow www.bocabearings.com in Organization settings > Capabilities, and ask the site host whether a bot/firewall rule should let it through",
+    "Ask Stepforth: are /general/stainless-steel-bearings and /general/stainless-steel-bearings-1 both meant to be indexed? Should we merge or differentiate them? And are the 'More About...' links on -1 crawlable?"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Stainless Steel Bearings (-1): retitle and change the H1 to 'Stainless Steel Bearing Styles & Sizes | Boca Bearings'",
+      "url": "https://www.bocabearings.com/general/stainless-steel-bearings-1",
+      "why": "Indexed with the same title as /general/stainless-steel-bearings, so the two pages compete for one query; this page covers styles and sizes"
+    },
+    {
+      "type": "fix",
+      "title": "Stainless Steel Bearings: retitle to 'Stainless Steel Bearing Materials: 440C, 304 & 316 | Boca Bearings'",
+      "url": "https://www.bocabearings.com/general/stainless-steel-bearings",
+      "why": "The page covers material types and properties; a distinct title ends the duplicate and targets the material-comparison searches"
+    },
+    {
+      "type": "fix",
+      "title": "Stainless Steel Bearings: add links and a shop CTA to the Stainless Steel Series and Ceramic Special Stainless Saltwater category pages",
+      "url": "https://www.bocabearings.com/general/stainless-steel-bearings",
+      "why": "About 470 words of guide copy with no product links and no call to action, so it passes no link equity and drops visitors at a dead end"
+    },
+    {
+      "type": "fix",
+      "title": "Stainless Steel Bearings (-1): make each 'More About...' label a plain crawlable link to its category page",
+      "url": "https://www.bocabearings.com/general/stainless-steel-bearings-1",
+      "why": "Eight sections (radial, mounted, insert, needle, clutch, thrust...) show 'More About...' text but no link URLs in the readable page [check: they may be script links]"
+    },
+    {
+      "type": "fix",
+      "title": "Stainless Steel Bearings: add a 3-question FAQ with FAQPage schema (e.g. 'Which stainless steel is best for saltwater bearings?')",
+      "url": "https://www.bocabearings.com/general/stainless-steel-bearings",
+      "why": "There are no short Q&A answers; one-sentence answers are what AI search engines quote. Specs must come from the catalog [check]"
+    },
+    {
+      "type": "fix",
+      "title": "Dimension Search: canonical the PageNum/filter parameter URLs to /dimension-search, and retitle the base page 'Bearing Size Search by ID, OD & Width (Metric & Inch) | Boca Bearings'",
+      "url": "https://www.bocabearings.com/dimension-search",
+      "why": "#4 page by views (2,604 in 30 days); the search index holds 10+ parameter copies that all share one generic title"
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (Nov 16-Dec 15)",
+    "WebFetch (stored copies of 2 /general/ pages)",
+    "WebSearch (bocabearings.com)",
+    "Ask_JR"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for /dimension-search, the stainless-steel-series category and /general/full-ceramic-and-ceramic-hybrid-bearings, and the shell proxy refused www.bocabearings.com (HTTP 403, host not allowlisted). Both 'audited' pages were read only from WebFetch stored copies (date unknown), so the audit covered copy, headings and links only. Title tags, meta descriptions, canonical tags, alt text and schema could not be checked.",
+    "Dimension Search fix is based on search-index titles and URLs plus HubSpot views, not a page read; that page is not counted in pages_audited.",
+    "Page selection: pages named in Mon/Tue fixes (home, fishing reel, RC engine, RC car, bicycle, ceramic hybrid, /bearingballtypes) were skipped. Today's picks were the next unread high-traffic pages that could be reached.",
+    "Ask_JR: a stainless-steel catalog search returned no usable stainless material match, so the FAQ fix carries [check] and gives no spec values.",
+    "Ninety: scores written before the log was committed (WTD days_run 3, fixes 18, pages 2; period resolved to the week of Dec 14)."
+  ],
+  "ninetySynced": true
+}
