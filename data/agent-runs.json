@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-16T12:10:58Z",
+  "updatedAt": "2026-12-17T11:14:27Z",
   "runs": [
+    {
+      "seat": "brand-listener",
+      "seatName": "Brand Listener Agent",
+      "date": "2026-12-17",
+      "ranAt": "2026-12-17T11:14:27Z",
+      "status": "ok",
+      "headline": "No new Boca mentions found in the last 24h (Dec 16–17); no dated competitor moves surfaced.",
+      "kpis": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "weekToDate": {
+        "days_run": 4,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "needsVioletCount": 0,
+      "ninetySynced": false,
+      "file": "data/runs/brand-listener/2026-12-17.json"
+    },
     {
       "seat": "content-creation-publication",
       "seatName": "Content Creation & Publication",

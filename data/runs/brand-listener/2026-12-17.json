@@ -1,0 +1,53 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-17",
+  "ranAt": "2026-12-17T11:14:27Z",
+  "status": "ok",
+  "headline": "No new Boca mentions found in the last 24h (Dec 16–17); no dated competitor moves surfaced.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Searches across the web, Reddit, YouTube and RC forums (RCTech, RCUniverse, RCTalk) returned only older Boca threads, directory listings and retailer pages; nothing dated in the window.",
+      "url": null
+    },
+    {
+      "type": "note",
+      "title": "Older item surfaced (not counted as new): Design World article on Boca's RC Go ceramic hybrid line, published Feb 2017.",
+      "url": "https://www.designworldonline.com/ceramic-hybrid-radial-bearing-line/"
+    },
+    {
+      "type": "note",
+      "title": "Older RCTech bearings thread surfaced (not counted as new): recommends Boca SR2C-ZZ ceramics; latest dated edit May 2024.",
+      "url": "https://www.rctech.net/forum/electric-off-road/1117906-bearings-maintenance-4.html",
+      "sentiment": "positive"
+    },
+    {
+      "type": "competitor",
+      "title": "CeramicSpeed / Enduro: only items from 2013 and Jul–Aug 2026 surfaced; nothing new dated Dec 16–17.",
+      "url": "https://cyclingindustry.news/ceramicspeed-acquires-u-s-test-lab-friction-facts/"
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "WebFetch",
+    "rctech.net",
+    "designworldonline.com",
+    "bikeradar.com"
+  ],
+  "errors": [
+    "Reddit and YouTube results came only via web search (no direct site results returned for the window); add_repo tool was unavailable, so the already-cloned repo was used."
+  ],
+  "ninetySynced": false
+}
