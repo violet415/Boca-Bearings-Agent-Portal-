@@ -1,0 +1,74 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-17",
+  "ranAt": "2026-12-17T11:48:18Z",
+  "status": "partial",
+  "headline": "Live pages still blocked, so 0 pages audited; 6 new fixes from search-index and HubSpot evidence, led by thin auto-generated /parts/ tag pages and three competing 'Lube, Tools and More' URL paths.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 6
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "pages_audited": 2,
+    "fixes_proposed": 24
+  },
+  "needsViolet": [
+    "Ask Stepforth: are the /parts/<keyword> tag pages (e.g. /parts/Jet, /parts/Life, /parts/Bearing-Tool) meant to be indexed, and can they noindex them or add canonicals?",
+    "Ask Stepforth to settle one URL path per category (/products/lubetoolsmore/ vs /products/lube--tools-and-more/, plus bearingapps/bearing-applications and bearingballtypes/bearing-and-ball-types from earlier this week) and 301 the rest.",
+    "Live page audits have been blocked all week: add bocabearings.com to this workspace's allowed network domains (claude.ai Settings > Capabilities, or org admin) so the agent can read title tags, meta, alt text and schema."
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "/parts/ tag pages (sitewide): add noindex,follow (or canonical to the matching category) on auto-generated /parts/<keyword> pages",
+      "url": "https://www.bocabearings.com/parts/Life",
+      "why": "Thin keyword pages like 'Life at Boca Bearings' and 'Jet at Boca Bearings' are indexed and compete with real category pages."
+    },
+    {
+      "type": "fix",
+      "title": "Lube, Tools and More: pick /products/lube--tools-and-more/ or /products/lubetoolsmore/ as the one path and 301 the other (including child pages)",
+      "url": "https://www.bocabearings.com/products/lube--tools-and-more",
+      "why": "Both paths are indexed for the same category and its children (Industrial Lube, UDL Dry Lube, LBT Lightning Lube, Tools), splitting signals."
+    },
+    {
+      "type": "fix",
+      "title": "/bearing-info/bearing-lube-tools-more: 301 to the main Lube, Tools and More category page",
+      "url": "http://www.bocabearings.com/bearing-info/bearing-lube-tools-more",
+      "why": "A third URL (on http) is indexed with the same 'Lube, Tools and More' title."
+    },
+    {
+      "type": "fix",
+      "title": "Model Search: canonical PageSize/ParentID/ItemMakes parameter URLs to /model-search and keep them out of the index",
+      "url": "https://www.bocabearings.com/model-search",
+      "why": "Filtered result URLs (e.g. PENN reel makes) are indexed under the same 'Model Search' title; page gets ~1,760 views/30 days in HubSpot."
+    },
+    {
+      "type": "fix",
+      "title": "Industrial Lube: retitle to 'Industrial Bearing Lubricants & Sprays (Sprayon and more) | Boca Bearings' and remove sort/searchSize URLs from the index",
+      "url": "https://www.bocabearings.com/products/lubetoolsmore/industrial-lube",
+      "why": "Current template title ':: Ceramic Bearing Specialists' is off-topic for lubricants, and a price-sorted parameter URL is indexed. Brand list [check] against current lineup."
+    },
+    {
+      "type": "fix",
+      "title": "Lube/Tools child pages: canonical repeated-segment URLs (/udl-dry-lube/udl-dry-lube, /tools/tools) and nested product paths (e.g. .../go-kart/bearing-soak-13930) to one URL each",
+      "url": "https://www.bocabearings.com/products/lubetoolsmore/udl-dry-lube/udl-dry-lube?ProductType=0",
+      "why": "The same category and product pages are reachable and indexed at several URL depths."
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (2026-11-17 to 2026-12-16, top 40 pages)",
+    "WebSearch (bocabearings.com index)",
+    "Ask_JR"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for RC Jet Turbine, Industrial Lube, /bearing-info/bearing-lube-tools-more, product JT-7900/6900D and /parts/Jet; direct HubSpot-URL fetches were withdrawn for lack of approval; the shell proxy refused www.bocabearings.com (HTTP 403, host not allowlisted). pages_audited=0; no title/meta/H1/alt/schema checks done. Fixes come from search-index titles/URLs and HubSpot views.",
+    "Page selection: skipped pages named in Mon-Wed logs. Targeted next unaudited high-view pages from HubSpot (RC Jet Turbine, Radial Full Ceramic, Model Search, Lube/Tools, Industrial Lube); none could be read.",
+    "Ask_JR: a lookup for JT-7900/6900D returned unrelated 7500-series parts, so no RC jet turbine spec fix was proposed.",
+    "Not Monday: weekly HubSpot/AEO numbers not pulled.",
+    "Ninety: scores written before commit (WTD days_run 4, fixes 24, pages 2; period resolved to week of Dec 14)."
+  ],
+  "ninetySynced": true
+}

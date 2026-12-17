@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-17T11:14:27Z",
+  "updatedAt": "2026-12-17T11:48:18Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-17",
+      "ranAt": "2026-12-17T11:48:18Z",
+      "status": "partial",
+      "headline": "Live pages still blocked, so 0 pages audited; 6 new fixes from search-index and HubSpot evidence, led by thin auto-generated /parts/ tag pages and three competing 'Lube, Tools and More' URL paths.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 6
+      },
+      "weekToDate": {
+        "days_run": 4,
+        "pages_audited": 2,
+        "fixes_proposed": 24
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/seo-coordinator/2026-12-17.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",
