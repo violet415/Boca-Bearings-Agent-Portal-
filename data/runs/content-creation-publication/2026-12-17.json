@@ -1,0 +1,53 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-17",
+  "ranAt": "2026-12-17T12:10:50Z",
+  "status": "ok",
+  "headline": "Buffer still has nothing scheduled Dec 17-23 on any channel; 5 posts went out this week (Mon LinkedIn + Facebook welcome, 3 short Facebook posts Wed). 2 drafts ready (Facebook motorcycle winter check, X holiday bearing cleaning).",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 2,
+    "posts_scheduled": 5
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "drafts_ready": 10,
+    "posts_scheduled": 5
+  },
+  "needsViolet": [
+    "Buffer queue empty for the 4th day: nothing scheduled on Facebook, LinkedIn or X for any weekday Dec 17-23; 10 drafts this week are waiting for review",
+    "Confirm the 3 short Facebook posts sent natively Dec 16 ('Very Cool!', 'Congrats!', 'Awesome!') are real page posts; they make up 3 of this week's 5 counted posts",
+    "Old LinkedIn/X posts from Nov 4-16 sit in Buffer with error status (expired Canva image links); delete them or re-attach images",
+    "Today's X draft links the Lube, Tools and More category: confirm which URL to use while SEO's one-URL fix is pending"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "Parking the bike for winter? Check the wheel bearings first",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Holiday downtime: clean and relube your bearings",
+      "channel": "twitter"
+    },
+    {
+      "type": "queue",
+      "title": "Next 7 days: 0 scheduled posts on all 6 channels; 0 awaiting approval. Sent this week: Dec 14 LinkedIn + Facebook, Dec 16 three short Facebook posts (posted directly on the network). At least 5 error-status posts from Nov 4-16 remain in Buffer"
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "Ask_JR product catalog",
+    "Canva design search",
+    "data/runs/brand-listener/2026-12-17.json",
+    "data/runs/seo-coordinator/2026-12-17.json"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory.",
+    "Asana connector failed to connect (not needed for this run).",
+    "Not Mon/Wed/Fri: no longer piece today. Not Monday: no performance pull."
+  ],
+  "ninetySynced": true
+}

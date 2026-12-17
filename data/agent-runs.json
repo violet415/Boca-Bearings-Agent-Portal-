@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-17T11:48:18Z",
+  "updatedAt": "2026-12-17T12:10:50Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-17",
+      "ranAt": "2026-12-17T12:10:50Z",
+      "status": "ok",
+      "headline": "Buffer still has nothing scheduled Dec 17-23 on any channel; 5 posts went out this week (Mon LinkedIn + Facebook welcome, 3 short Facebook posts Wed). 2 drafts ready (Facebook motorcycle winter check, X holiday bearing cleaning).",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 2,
+        "posts_scheduled": 5
+      },
+      "weekToDate": {
+        "days_run": 4,
+        "drafts_ready": 10,
+        "posts_scheduled": 5
+      },
+      "needsVioletCount": 4,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-17.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
@@ -28,7 +49,7 @@
       "date": "2026-12-17",
       "ranAt": "2026-12-17T11:14:27Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 16–17); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 16\u201317); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -91,7 +112,7 @@
       "date": "2026-12-16",
       "ranAt": "2026-12-16T11:13:52Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 15–16); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 15\u201316); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -154,7 +175,7 @@
       "date": "2026-12-15",
       "ranAt": "2026-12-15T11:14:07Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 14–15); no notable new competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 14\u201315); no notable new competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
