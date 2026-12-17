@@ -49,5 +49,5 @@
   "errors": [
     "Reddit and YouTube results came only via web search (no direct site results returned for the window); add_repo tool was unavailable, so the already-cloned repo was used."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
