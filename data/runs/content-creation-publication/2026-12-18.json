@@ -1,0 +1,57 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-18",
+  "ranAt": "2026-12-18T12:10:30Z",
+  "status": "ok",
+  "headline": "Buffer has nothing scheduled Dec 18-24 on any channel; 8 posts went out this week (goal 5 met), including Thursday's motorcycle winter-check post on Facebook. 3 drafts ready (Facebook app finder, LinkedIn holiday thank-you, LinkedIn EMQ article).",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 8
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "drafts_ready": 13,
+    "posts_scheduled": 8
+  },
+  "needsViolet": [
+    "Queue gap: Facebook, LinkedIn and X have no scheduled posts on any business day Dec 18-24. Only unscheduled Buffer drafts dated Dec 22 exist",
+    "6 stale Buffer drafts have past due dates (Dec 15 and Dec 17: DESTROY15 RC promo, 316 stainless, holiday-shipping last call, 2027 stocking program). Delete them or give them new dates",
+    "Dec 22 Buffer drafts (bicycle last-minute gift, warehouse automation article 'live now'): confirm the holiday-shipping claim and that the article is published before scheduling"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "Find bearings for your reel, RC car, bike or motorcycle with Bearings by Application",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Thank you for 2026, and heading into our 40th year",
+      "channel": "linkedin"
+    },
+    {
+      "type": "draft",
+      "title": "LinkedIn article: Quiet by design, when to specify EMQ bearings",
+      "channel": "linkedin"
+    },
+    {
+      "type": "queue",
+      "title": "Next 7 days: 0 scheduled posts on all 6 channels. 9 Buffer drafts carry due dates of Dec 15, 17 and 22 but are not scheduled. Sent this week: 8 (Dec 14 LinkedIn + Facebook, Dec 16 three short Facebook posts, Dec 17 Facebook motorcycle post + LinkedIn and Facebook holiday lunch), all posted directly on the networks"
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "data/runs/brand-listener/2026-12-18.json",
+    "data/runs/seo-coordinator/2026-12-18.json",
+    "Ask_JR catalog search",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ask_JR: a search filtered to EMQ noise quality returned 7500-DLG parts rated noise quality 0, so the EMQ article uses no part numbers or specs and marks Boca-specific details [check].",
+    "Not Monday: performance metrics not pulled."
+  ],
+  "ninetySynced": true
+}

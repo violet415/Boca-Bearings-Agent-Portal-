@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-18T11:53:09Z",
+  "updatedAt": "2026-12-18T12:10:30Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-18",
+      "ranAt": "2026-12-18T12:10:30Z",
+      "status": "ok",
+      "headline": "Buffer has nothing scheduled Dec 18-24 on any channel; 8 posts went out this week (goal 5 met), including Thursday's motorcycle winter-check post on Facebook. 3 drafts ready (Facebook app finder, LinkedIn holiday thank-you, LinkedIn EMQ article).",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 8
+      },
+      "weekToDate": {
+        "days_run": 5,
+        "drafts_ready": 13,
+        "posts_scheduled": 8
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-18.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
