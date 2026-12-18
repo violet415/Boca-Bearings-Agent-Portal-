@@ -1,0 +1,59 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-18",
+  "ranAt": "2026-12-18T11:14:09Z",
+  "status": "ok",
+  "headline": "No new Boca mentions found in the last 24h (Dec 17–18); no dated competitor moves surfaced. Week closes at 0 mentions, 0 negatives.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Searches across the web, Reddit, YouTube, news and RC forums (RCTech, RCTalk, RCUniverse, Arrma Forum) returned only older Boca threads, retailer listings and past press releases; nothing dated in the window.",
+      "url": null,
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Older RC news item surfaced (not counted as new): LiveRC post on Boca 1/5-scale bearing kits.",
+      "url": "https://www.liverc.com/news/boca-bearings-announces-all-new-15-scale-bearing-kits/",
+      "sentiment": null
+    },
+    {
+      "type": "competitor",
+      "title": "Bones: homepage shows blog posts dated Nov 25–Dec 11 (skate video parts, team signing) and a 'Golden Ticket Winner List' banner; no new launch or holiday promo found.",
+      "url": "https://bonesbearings.com/",
+      "sentiment": null
+    },
+    {
+      "type": "competitor",
+      "title": "CeramicSpeed / VXB / Enduro: only items from Jul–Aug 2026 or evergreen product pages surfaced; nothing new dated Dec 17–18.",
+      "url": "https://cyclingindustry.news/ceramicspeed-brakes-ground-for-new-hq/",
+      "sentiment": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "WebFetch",
+    "bonesbearings.com",
+    "rctech.net",
+    "liverc.com",
+    "cyclingindustry.news",
+    "prweb.com"
+  ],
+  "errors": [
+    "bocabearings.com/industrial-updates could not be fetched (client error); not needed for mention counts.",
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": true
+}
