@@ -1,0 +1,82 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-18",
+  "ranAt": "2026-12-18T11:53:09Z",
+  "status": "partial",
+  "headline": "Live pages still blocked, so 0 pages audited; 7 new fixes from search-index and HubSpot evidence, led by an indexed 'Attribute Groups (backend only)' page and the all-caps 'BEARINGAPPS' hub title.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 7
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "pages_audited": 2,
+    "fixes_proposed": 31
+  },
+  "needsViolet": [
+    "Live page audits blocked all week (5 of 5 runs): add bocabearings.com to this workspace's allowed network domains (claude.ai Organization settings > Capabilities) and ask Stepforth/the host whether a firewall rule blocks Claude's fetcher (site returns client errors)",
+    "Ask Stepforth: a backend page 'Attribute Groups (backend only)' (/products/attribute-groups-(backend-only)?...) is in the search index. Can they noindex it and drop it from the sitemap?",
+    "Ask Stepforth: are ?ProductType=0/2 URLs canonicalized to the clean category URL sitewide? Search results show both variants indexed."
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Attribute Groups (backend only): add noindex, remove from sitemap, and block from public navigation",
+      "url": "https://www.bocabearings.com/products/attribute-groups-(backend-only)?ProductType=2&ItemMakes=OFNA_ENGINES",
+      "why": "A backend-only page is indexed under the title 'Attribute Groups (backend only) by Boca Bearings', which wastes crawl budget and looks broken to searchers"
+    },
+    {
+      "type": "fix",
+      "title": "Bearings by Application hub: retitle from 'BEARINGAPPS by Boca Bearings' to 'Bearings by Application: Fishing Reel, RC, Bicycle & More | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingapps",
+      "why": "Title tag is the raw all-caps URL slug; the hub had 586 views in 30 days (29% bounce), so it is a key entry page with no keyword in its title"
+    },
+    {
+      "type": "fix",
+      "title": "Longboard Bearings: 301 or canonical /products/bearing-applications/longboard-bearings to Skateboard and Longboard Bearings",
+      "url": "https://www.bocabearings.com/products/bearing-applications/longboard-bearings",
+      "why": "Two separate indexed category pages target the same 'longboard bearings' search and compete with each other"
+    },
+    {
+      "type": "fix",
+      "title": "Category pages (sitewide): canonical ?ProductType=0/2 URLs to the clean category URL",
+      "url": "https://www.bocabearings.com/products/bearingapps/motorcycle-wheel-bearings?ProductType=2",
+      "why": "Motorcycle Wheel, Skateboard/Longboard, EMQ and radial category pages are indexed with ProductType parameters, duplicating the base pages"
+    },
+    {
+      "type": "fix",
+      "title": "EMQ Bearings category: retitle 'Electric Motor Bearings by Boca Bearings' to 'EMQ Electric Motor Quality Bearings, Ceramic Hybrid & Steel | Boca Bearings' and canonical filter URLs (P_Width_equal, loadResults)",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/electric-motor-quality-emq-bearings",
+      "why": "Title omits 'EMQ', the term buyers and Boca's own press releases use, and a filtered '(emq)' parenthesis-path URL is indexed as a duplicate [check series names]"
+    },
+    {
+      "type": "fix",
+      "title": "EMQ blog post: retitle from 'EMQ Bearings by Boca Bearings' to 'Silence Is Golden: EMQ Bearings for Noise-Sensitive Applications | Boca Bearings'",
+      "url": "https://www.bocabearings.com/blogs/silence-is-golden-explore-our-new-emq-bearings-for-noise-sensitive-applications",
+      "why": "The post's title tag reads like a category page and duplicates the EMQ category intent instead of matching the article headline"
+    },
+    {
+      "type": "fix",
+      "title": "Product page title template: add bearing type and size after the part number (e.g. '#MCK-029C-YS/C3 Ceramic Hybrid Motorcycle Bearing [check size] | Boca Bearings')",
+      "url": "https://www.bocabearings.com/products/mck-029c-ys-c3-15870",
+      "why": "Product titles are only the part number ('#MCK-029C-YS/C3 by Boca Bearings'), so they can't match descriptive searches like 'ceramic motorcycle wheel bearing'"
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (Nov 18-Dec 17)",
+    "WebSearch (site-restricted to bocabearings.com)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for 3 EMQ URLs (category, radial EMQ series, blog post); a direct motorcycle-page fetch and an archive.org copy were withdrawn for lack of approval (unattended run); the shell proxy refused www.bocabearings.com (HTTP 403, host not allowlisted). pages_audited=0; no meta description, H1, alt-text, link or schema checks were possible.",
+    "All 7 fixes are based on indexed titles and URLs from WebSearch plus HubSpot 30-day views, not page reads.",
+    "Page selection: skipped pages named in Mon-Thu logs. Targeted the next unaudited high-view pages from HubSpot (Motorcycle Wheel 187 views, Skateboard/Longboard 161, EMQ 162, BEARINGAPPS hub 586); none could be read.",
+    "Ask_JR: lookup for MCK-029C-YS/C3 returned unrelated 7500-DLG parts, so the product-title example carries [check] and no spec values.",
+    "Not Monday: weekly HubSpot/AEO numbers not pulled.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ninety: scores written before commit (WTD days_run 5, fixes 31, pages 2; period resolved to week of Dec 14)."
+  ],
+  "ninetySynced": true
+}

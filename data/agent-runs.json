@@ -1,13 +1,34 @@
 {
-  "updatedAt": "2026-12-18T11:14:09Z",
+  "updatedAt": "2026-12-18T11:53:09Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-18",
+      "ranAt": "2026-12-18T11:53:09Z",
+      "status": "partial",
+      "headline": "Live pages still blocked, so 0 pages audited; 7 new fixes from search-index and HubSpot evidence, led by an indexed 'Attribute Groups (backend only)' page and the all-caps 'BEARINGAPPS' hub title.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 7
+      },
+      "weekToDate": {
+        "days_run": 5,
+        "pages_audited": 2,
+        "fixes_proposed": 31
+      },
+      "ninetySynced": true,
+      "needsVioletCount": 3,
+      "file": "data/runs/seo-coordinator/2026-12-18.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",
       "date": "2026-12-18",
       "ranAt": "2026-12-18T11:14:09Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 17–18); no dated competitor moves surfaced. Week closes at 0 mentions, 0 negatives.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 17\u201318); no dated competitor moves surfaced. Week closes at 0 mentions, 0 negatives.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -70,7 +91,7 @@
       "date": "2026-12-17",
       "ranAt": "2026-12-17T11:14:27Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 16–17); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 16\u201317); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -133,7 +154,7 @@
       "date": "2026-12-16",
       "ranAt": "2026-12-16T11:13:52Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 15–16); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 15\u201316); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -196,7 +217,7 @@
       "date": "2026-12-15",
       "ranAt": "2026-12-15T11:14:07Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 14–15); no notable new competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 14\u201315); no notable new competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
