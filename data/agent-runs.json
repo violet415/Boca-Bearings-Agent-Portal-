@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-18T12:10:30Z",
+  "updatedAt": "2026-12-21T11:14:09Z",
   "runs": [
+    {
+      "seat": "brand-listener",
+      "seatName": "Brand Listener Agent",
+      "date": "2026-12-21",
+      "ranAt": "2026-12-21T11:14:09Z",
+      "status": "ok",
+      "headline": "No new Boca mentions since Fri Dec 18. Week in review (Dec 14\u201318): 0 mentions on every channel, tone n/a; top competitor move: VXB's run of robotics/EV/drone bearing blog posts (Dec 9\u201317). Suggested action: publish a current robotics or automation bearing post so Boca shows up in that same conversation.",
+      "kpis": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "needsVioletCount": 0,
+      "ninetySynced": false,
+      "file": "data/runs/brand-listener/2026-12-21.json"
+    },
     {
       "seat": "content-creation-publication",
       "seatName": "Content Creation & Publication",

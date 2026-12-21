@@ -1,0 +1,60 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-21",
+  "ranAt": "2026-12-21T11:14:09Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Fri Dec 18. Week in review (Dec 14\u201318): 0 mentions on every channel, tone n/a; top competitor move: VXB's run of robotics/EV/drone bearing blog posts (Dec 9\u201317). Suggested action: publish a current robotics or automation bearing post so Boca shows up in that same conversation.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "week-in-review",
+      "title": "Last week (Dec 14\u201318): 5 of 5 runs done. 0 new Boca mentions (Reddit 0, YouTube 0, forums 0, reviews 0, news 0), 0 negatives. Overall tone: n/a; searches only turned up older fishing-reel and RC forum threads. Top competitor move: VXB published 5 robotics, EV and drone bearing blog posts Dec 9\u201317. Suggested action: answer that with a Boca robotics or automation application post (e.g. linear and thin-section bearings), linked to the Feb 2026 automation lineup release.",
+      "url": "https://vxb.com/blogs/news"
+    },
+    {
+      "type": "note",
+      "title": "Searches across the web, Reddit, YouTube and RC forums (RCTech, RCUniverse) returned only older Boca threads, retailer listings and past press releases; nothing dated Dec 18\u201321.",
+      "url": null
+    },
+    {
+      "type": "note",
+      "title": "Older Boca press release surfaced (not counted as new): automation and robotics linear bearing expansion, dated Feb 25, 2026.",
+      "url": "https://www.streetinsider.com/Press+Releases/Boca+Bearings+has+expanded+its+automation+bearing+inventory,+adding+new+options+for+linear+motion,+industrial+automation,+and+robotics+applications/26057288.html"
+    },
+    {
+      "type": "competitor",
+      "title": "VXB: no promo; the blog has new robotics/EV posts (latest Dec 17), and the site warns that orders may not arrive before Christmas.",
+      "url": "https://vxb.com/blogs/news"
+    },
+    {
+      "type": "competitor",
+      "title": "CeramicSpeed: only Jul\u2013Aug 2026 items surfaced; nothing new dated Dec 18\u201321.",
+      "url": "https://cyclingindustry.news/ceramicspeed-brakes-ground-for-new-hq/"
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "WebFetch",
+    "vxb.com",
+    "streetinsider.com",
+    "rctech.net",
+    "rcuniverse.com",
+    "bassresource.com"
+  ],
+  "errors": [
+    "Coverage note: web search has no date filter and returned nothing dated Fri Dec 18\u2013Mon Dec 21, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon/Google reviews.",
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": false
+}
