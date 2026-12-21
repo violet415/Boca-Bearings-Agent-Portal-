@@ -1,0 +1,100 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-21",
+  "ranAt": "2026-12-21T11:48:43Z",
+  "status": "partial",
+  "headline": "Live pages still blocked, so 0 pages audited; 8 fixes from search-index and HubSpot evidence, led by the 47-character sitewide title suffix and SiC/Shimano title fixes. Last week: 10,392 page views, 155 form submissions.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 8
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 8
+  },
+  "weeklyNumbers": {
+    "period": "2026-12-14 to 2026-12-20",
+    "siteViews": 10392,
+    "submissions": 155,
+    "pageBounceRate": 0.612,
+    "topPages": [
+      "/search (1,267)",
+      "/ (1,098)",
+      "/dimension-search (517)",
+      "/my-cart/checkout (326)",
+      "/products/bearingapps/fishing-reel-bearings (312)"
+    ],
+    "aeoVisibility": "not available"
+  },
+  "needsViolet": [
+    "Live page audits blocked 6 runs in a row: WebFetch gets a site-side client error on every bocabearings.com page and the shell proxy does not allow the host. Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a firewall rule blocks Claude's fetcher",
+    "HubSpot AEO metrics need the marketing.aeo.read permission: reconnect the HubSpot connector and tick that permission (or ask a HubSpot admin to approve it)",
+    "Ask Stepforth: can the sitewide title template drop ':: Ceramic Bearing Specialists' in favor of ' | Boca Bearings'? And should the 2013 fishing reel PDF catalog be noindexed or replaced?"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Title template (sitewide): replace the suffix ' by Boca Bearings :: Ceramic Bearing Specialists' with ' | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-full-ceramic-bearings",
+      "why": "The 47-character suffix pushes most titles past ~60 characters (the Full Ceramic title is ~100), so the keyword part gets cut off in search results"
+    },
+    {
+      "type": "fix",
+      "title": "Radial Full Ceramic Bearings: retitle to 'Full Ceramic Bearings - Deep Groove & Miniature | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-full-ceramic-bearings",
+      "why": "Leads with the term buyers search ('full ceramic bearings') and fits in one search-result line; 309 views in 30 days"
+    },
+    {
+      "type": "fix",
+      "title": "SIC Series: retitle 'SIC Series' to 'Silicon Carbide (SiC) Full Ceramic Bearings | Boca Bearings' and check why the URL ends in -1",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-full-ceramic-bearings/sic-series-1?ProductType=0",
+      "why": "'SIC' alone is not searched; the catalog confirms these are full ceramic silicon carbide rings and balls. A '-1' slug usually means a duplicate page exists [check]"
+    },
+    {
+      "type": "fix",
+      "title": "SiC product descriptions: correct 'Silicone Carbide' to 'Silicon Carbide' and 'Full Compliment' to 'Full Complement'",
+      "url": "https://www.bocabearings.com/products/6002-sic-fc-ld-23044",
+      "why": "Misspelled material and retainer terms in catalog descriptions (seen on 6002 and 6004 SIC FC LD) miss exact-match searches and read as low quality"
+    },
+    {
+      "type": "fix",
+      "title": "RC Jet Turbine Bearings: give make/model filter URLs turbine-specific titles (e.g. 'KingTech K-170F Turbine Bearings | Boca Bearings') or canonical them to the base page",
+      "url": "https://www.bocabearings.com/products/bearingapps/rc-jet-turbine-bearings",
+      "why": "Filter URLs for KingTech, PST, Schreckling and others are indexed under one identical title; turbine-model searches are high intent and currently get a generic result"
+    },
+    {
+      "type": "fix",
+      "title": "Shimano cross reference: retitle from lowercase 'shimano fishing reel bearing cross reference' to 'Shimano Reel Bearing Cross Reference by Model | Boca Bearings'",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/shimano-fishing-reel-bearing-cross-reference",
+      "why": "All-lowercase title looks auto-generated in results; 133 views in 30 days on a page that matches a common reel-repair search"
+    },
+    {
+      "type": "fix",
+      "title": "Old fishing reel PDF catalog (2013): add noindex (X-Robots-Tag) or replace it with the current catalog plus a link to the live cross-reference page",
+      "url": "https://www.bocabearings.com/Files/Images/drawings/fishing-reel-bearing-catalog.pdf",
+      "why": "A 2013 PDF titled 'DEALER PROGRAMS AVAILABLE...' ranks for Shimano cross-reference searches next to the live page, sending buyers to outdated info"
+    },
+    {
+      "type": "fix",
+      "title": "Shimano cross reference: add a 2-3 sentence intro answer and a short FAQ with FAQPage schema (e.g. 'How do I find the right bearing for my Shimano reel?')",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/shimano-fishing-reel-bearing-cross-reference",
+      "why": "Short quotable answers are what AI search cites; page content could not be read to confirm none exists [check]; any sizes must come from the catalog"
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (Dec 14-20; Nov 21-Dec 20)",
+    "WebSearch (site-restricted to bocabearings.com)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for the Radial Full Ceramic, RC Jet Turbine and Shimano cross-reference pages; first attempts on the clean URLs were withdrawn for lack of approval (unattended run). pages_audited=0; no meta description, H1, alt-text, link or schema checks were possible.",
+    "All 8 fixes are based on indexed titles and URLs from WebSearch, HubSpot 30-day views and Ask_JR catalog data, not page reads.",
+    "Page selection: skipped pages named in Dec 14-18 logs; picked the next unaudited high-view pages from HubSpot (Radial Full Ceramic 309, RC Jet Turbine 240, Shimano cross reference 133 views in 30 days).",
+    "Monday numbers: HubSpot get_aeo_metrics failed (missing marketing.aeo.read permission), so AI search visibility is 'not available'. Site views come from a TOTALS report for Dec 14-20; the WEEKLY summary used Sun-Sat buckets so it was not used.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+  ],
+  "ninetySynced": null
+}

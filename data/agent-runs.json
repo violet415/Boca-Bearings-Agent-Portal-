@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-21T11:14:09Z",
+  "updatedAt": "2026-12-21T11:48:43Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-21",
+      "ranAt": "2026-12-21T11:48:43Z",
+      "status": "partial",
+      "headline": "Live pages still blocked, so 0 pages audited; 8 fixes from search-index and HubSpot evidence, led by the 47-character sitewide title suffix and SiC/Shimano title fixes. Last week: 10,392 page views, 155 form submissions.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 8
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 8
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": null,
+      "file": "data/runs/seo-coordinator/2026-12-21.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",
