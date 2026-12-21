@@ -94,7 +94,8 @@
     "All 8 fixes are based on indexed titles and URLs from WebSearch, HubSpot 30-day views and Ask_JR catalog data, not page reads.",
     "Page selection: skipped pages named in Dec 14-18 logs; picked the next unaudited high-view pages from HubSpot (Radial Full Ceramic 309, RC Jet Turbine 240, Shimano cross reference 133 views in 30 days).",
     "Monday numbers: HubSpot get_aeo_metrics failed (missing marketing.aeo.read permission), so AI search visibility is 'not available'. Site views come from a TOTALS report for Dec 14-20; the WEEKLY summary used Sun-Sat buckets so it was not used.",
-    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ninety: 3 scores written after the log was committed (WTD days_run 1, fixes 8, pages 0; period resolved to the week of Dec 21)."
   ],
-  "ninetySynced": null
+  "ninetySynced": true
 }
