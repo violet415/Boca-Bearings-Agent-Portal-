@@ -1,0 +1,62 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-21",
+  "ranAt": "2026-12-21T12:11:05Z",
+  "status": "ok",
+  "headline": "Buffer has 0 posts sent or scheduled for Dec 21-27 on any channel; 3 drafts ready (Facebook reel service, LinkedIn robotics/automation, blog outline). Last week: 8 posts, 159 reactions, 8 comments; latest e-blast 15.3% open, 0.4% click (non-bot).",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 0
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 0
+  },
+  "needsViolet": [
+    "Queue gap: Facebook, LinkedIn and X have nothing scheduled on any business day Dec 21-28; only unscheduled Buffer drafts dated Dec 22 exist",
+    "Dec 22 Buffer drafts: the bicycle post says there is still time to get it under the tree, and the warehouse automation post says the article is live. Confirm both before scheduling, or redate them",
+    "6 stale Buffer drafts still carry past due dates (Dec 15 and Dec 17). Delete them or give them new dates"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "Holiday downtime is reel-service time (Shimano cross-reference)",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Bearings for robotics and automation: tell us your load, speed and space",
+      "channel": "linkedin"
+    },
+    {
+      "type": "draft",
+      "title": "Blog outline: Bearings for robotics and automation, a practical selection guide",
+      "channel": "blog"
+    },
+    {
+      "type": "queue",
+      "title": "Next 7 days (Dec 21-28): 0 scheduled posts on all 6 channels. 3 unscheduled Buffer drafts dated Dec 22 (Facebook, X, LinkedIn) and 6 stale drafts dated Dec 15 and 17. Nothing sent since Dec 17."
+    },
+    {
+      "type": "performance",
+      "title": "Last week (Dec 14-20): 8 posts sent (all posted directly on Facebook/LinkedIn), 159 reactions, 8 comments. Latest HubSpot e-blast (sent in the Nov 21-Dec 20 window): 11,203 delivered, 15.3% open, 0.41% click, 0.58% unsubscribe, excluding bots."
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "HubSpot marketing email analytics (Nov 21-Dec 20)",
+    "data/runs/brand-listener/2026-12-21.json",
+    "data/runs/seo-coordinator/2026-12-21.json",
+    "Ask_JR catalog search",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ask_JR name searches for 'linear' and 'thin section' returned only 7500-DLG radial bearings, so the robotics drafts use no part numbers and mark Boca-specific stock details [check].",
+    "Longer-piece rotation: Fri was a LinkedIn article, so today's piece is a blog outline."
+  ],
+  "ninetySynced": true
+}

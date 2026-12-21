@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-21T11:48:43Z",
+  "updatedAt": "2026-12-21T12:11:05Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-21",
+      "ranAt": "2026-12-21T12:11:05Z",
+      "status": "ok",
+      "headline": "Buffer has 0 posts sent or scheduled for Dec 21-27 on any channel; 3 drafts ready (Facebook reel service, LinkedIn robotics/automation, blog outline). Last week: 8 posts, 159 reactions, 8 comments; latest e-blast 15.3% open, 0.4% click (non-bot).",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 0
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 0
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-21.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
