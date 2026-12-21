@@ -56,5 +56,5 @@
     "Coverage note: web search has no date filter and returned nothing dated Fri Dec 18\u2013Mon Dec 21, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon/Google reviews.",
     "add_repo tool was not available in this session; used the repo already cloned in the working directory."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
