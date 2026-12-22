@@ -1,0 +1,80 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-22",
+  "ranAt": "2026-12-22T11:47:59Z",
+  "status": "partial",
+  "headline": "Live pages still blocked (7th run), so 0 pages audited; 7 fixes for Radial Deep Groove, Stainless Steel Series and Thrust from search-index and catalog evidence, led by duplicate-URL canonicals and keyword titles.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 7
+  },
+  "weekToDate": {
+    "days_run": 2,
+    "pages_audited": 0,
+    "fixes_proposed": 15
+  },
+  "needsViolet": [
+    "Live page audits blocked 7 runs in a row: WebFetch gets a site-side client error on every bocabearings.com page and the shell proxy rejects the host (403). Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a firewall rule blocks Claude's fetcher",
+    "Catalog data check: Ask_JR lists ball material 'STAINLESS STEEL 440C' for 608-LL/T9/C3 LD ZRO2, while its description says zirconia balls; and HSB3645 30241 SS 1-3/16IN shows a $0 retail price. Wrong specs flow into product pages and any Product schema",
+    "Ask Stepforth: should filtered category URLs (?loadResults=true...) and the duplicate /bearing-and-ball-types/ paths be canonicalized or noindexed sitewide?"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Radial Deep Groove Bearings: pick one URL path (/products/bearingballtypes/radial-bearings) and add a rel=canonical on the /bearing-and-ball-types/ duplicate and on ?loadResults=true filter URLs (or noindex filtered results)",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-bearings",
+      "why": "Search shows the same category indexed under two paths plus dimension-filter URLs (e.g. P_Id_equal=0.5), splitting ranking signals for a 367-view page"
+    },
+    {
+      "type": "fix",
+      "title": "Radial Deep Groove Bearings: retitle to 'Radial Deep Groove Ball Bearings - Metric & Inch | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-bearings",
+      "why": "Adds 'ball bearings' and metric/inch (catalog has both) and fits one search-result line instead of the 47-character ':: Ceramic Bearing Specialists' suffix"
+    },
+    {
+      "type": "fix",
+      "title": "Stainless Steel Series: retitle to 'Stainless Steel Ball Bearings (440C) - Radial Series | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-bearings/stainless-steel-series",
+      "why": "'Stainless Steel Series' is not a search phrase; the catalog lists these rings and balls as 440C stainless, which buyers search for; 297 views in 30 days"
+    },
+    {
+      "type": "fix",
+      "title": "Stainless Steel Series: link it from both /general/stainless-steel-bearings guide pages and set the series page as the target for 'stainless steel bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-bearings/stainless-steel-series",
+      "why": "Three Boca pages with near-identical 'Stainless Steel Bearings' titles compete in results; the shoppable series page should be the one that ranks"
+    },
+    {
+      "type": "fix",
+      "title": "Thrust Bearings: retitle 'Thrust Bearings for Industry' to 'Thrust Ball Bearings - Steel, Stainless & Full Ceramic | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/thrust-bearings",
+      "why": "'for Industry' narrows the page; the subcategories (Standard & Stainless Steel Ball Series, Thrust Full Ceramic) cover the materials buyers search"
+    },
+    {
+      "type": "fix",
+      "title": "Thrust Bearings: canonical the /bearing-and-ball-types/thrust-bearings?loadResults=true&P_DimensionType=metric URL to the main thrust page",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/thrust-bearings",
+      "why": "Indexed duplicate with a different title ('Thrust Bearings') splits the page's search signals"
+    },
+    {
+      "type": "fix",
+      "title": "Thrust product pages (e.g. 1-1/2-STP): change the product title template from '<part> by Boca Bearings :: ...' to '<part> Thrust Ball Bearing <ID x OD x W> | Boca Bearings' using catalog fields",
+      "url": "https://www.bocabearings.com/products/1-1-2-stp-10629",
+      "why": "Titles that are only a part number say nothing to searchers who don't already know the code; dimensions must come from the catalog fields, not typed by hand"
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (Nov 22-Dec 21)",
+    "WebSearch (site-restricted to bocabearings.com)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for Stainless Steel Series, Radial Deep Groove and Thrust pages; direct URL fetches were withdrawn for lack of approval (unattended run); curl blocked by proxy (403). pages_audited=0; no meta description, H1, alt-text, link or schema checks were possible.",
+    "All 7 fixes are based on indexed titles/URLs from WebSearch, HubSpot 30-day views and Ask_JR catalog data, not page reads.",
+    "Page selection: skipped pages named in Dec 14-21 logs; picked the next unaudited high-view category pages from HubSpot (Radial Deep Groove 367, Stainless Steel Series 297, Thrust 142 views in 30 days).",
+    "Not Monday, so no weekly HubSpot numbers pulled.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+  ],
+  "ninetySynced": true
+}
