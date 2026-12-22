@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-22T11:47:59Z",
+  "updatedAt": "2026-12-22T12:11:04Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-22",
+      "ranAt": "2026-12-22T12:11:04Z",
+      "status": "ok",
+      "headline": "Buffer still has 0 posts sent or scheduled for Dec 21-27; 2 drafts ready (Facebook post-Christmas RC upgrade, X 440C stainless tie-in to SEO's Stainless Steel Series fixes).",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 2,
+        "posts_scheduled": 0
+      },
+      "weekToDate": {
+        "days_run": 2,
+        "drafts_ready": 5,
+        "posts_scheduled": 0
+      },
+      "needsVioletCount": 4,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-22.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
@@ -91,7 +112,7 @@
       "date": "2026-12-21",
       "ranAt": "2026-12-21T11:14:09Z",
       "status": "ok",
-      "headline": "No new Boca mentions since Fri Dec 18. Week in review (Dec 14–18): 0 mentions on every channel, tone n/a; top competitor move: VXB's run of robotics/EV/drone bearing blog posts (Dec 9–17). Suggested action: publish a current robotics or automation bearing post so Boca shows up in that same conversation.",
+      "headline": "No new Boca mentions since Fri Dec 18. Week in review (Dec 14\u201318): 0 mentions on every channel, tone n/a; top competitor move: VXB's run of robotics/EV/drone bearing blog posts (Dec 9\u201317). Suggested action: publish a current robotics or automation bearing post so Boca shows up in that same conversation.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -154,7 +175,7 @@
       "date": "2026-12-18",
       "ranAt": "2026-12-18T11:14:09Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 17–18); no dated competitor moves surfaced. Week closes at 0 mentions, 0 negatives.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 17\u201318); no dated competitor moves surfaced. Week closes at 0 mentions, 0 negatives.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -217,7 +238,7 @@
       "date": "2026-12-17",
       "ranAt": "2026-12-17T11:14:27Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 16–17); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 16\u201317); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -280,7 +301,7 @@
       "date": "2026-12-16",
       "ranAt": "2026-12-16T11:13:52Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 15–16); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 15\u201316); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -343,7 +364,7 @@
       "date": "2026-12-15",
       "ranAt": "2026-12-15T11:14:07Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 14–15); no notable new competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 14\u201315); no notable new competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
