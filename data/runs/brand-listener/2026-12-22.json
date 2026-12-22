@@ -1,0 +1,46 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-22",
+  "ranAt": "2026-12-22T11:18:55Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Mon Dec 21; no notable new competitor moves surfaced.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 2,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Searches across the web, Reddit, YouTube and RC forums (RCTech, RCUniverse, RC10Talk, RCTalk) returned only older Boca threads, directory listings and retailer pages; nothing dated Dec 21-22.",
+      "url": null
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / CeramicSpeed / Bones / Enduro: searches surfaced only retailer listings and older posts; nothing new dated Dec 21-22.",
+      "url": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "rcuniverse.com",
+    "rctech.net",
+    "rc10talk.com",
+    "rctalk.com",
+    "bassresource.com",
+    "vxb.com"
+  ],
+  "errors": [
+    "Coverage note: web search has no date filter and returned nothing dated Dec 21-22, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon/Google reviews.",
+    "WebFetch of vxb.com/blogs/news was not permitted in this unattended run, so VXB's blog could not be re-read directly.",
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": true
+}
