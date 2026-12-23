@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-23T11:14:11Z",
+  "updatedAt": "2026-12-23T11:48:06Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-23",
+      "ranAt": "2026-12-23T11:48:06Z",
+      "status": "partial",
+      "headline": "Live pages still blocked (8th run), so 0 pages audited; 7 fixes for One-Way Clutch and Balls categories from search-index evidence, led by keyword titles and duplicate-URL canonicals.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 7
+      },
+      "weekToDate": {
+        "days_run": 3,
+        "pages_audited": 0,
+        "fixes_proposed": 22
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": false,
+      "file": "data/runs/seo-coordinator/2026-12-23.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",

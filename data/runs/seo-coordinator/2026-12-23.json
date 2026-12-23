@@ -1,0 +1,81 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-23",
+  "ranAt": "2026-12-23T11:48:06Z",
+  "status": "partial",
+  "headline": "Live pages still blocked (8th run), so 0 pages audited; 7 fixes for One-Way Clutch and Balls categories from search-index evidence, led by keyword titles and duplicate-URL canonicals.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 7
+  },
+  "weekToDate": {
+    "days_run": 3,
+    "pages_audited": 0,
+    "fixes_proposed": 22
+  },
+  "needsViolet": [
+    "Live page audits blocked 8 runs in a row: WebFetch gets a site-side client error on every bocabearings.com page and the shell proxy rejects the host (403). Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a firewall rule blocks Claude's fetcher",
+    "Ask_JR name search returns unrelated 7500-DLG radial bearings for 'one way clutch', 'ceramic ball' and 'RCB', so specs for clutch bearings and loose balls could not be checked against the catalog",
+    "Ask Stepforth: one plan for the duplicate /bearing-and-ball-types/ paths and sort/filter parameter URLs sitewide (canonical vs noindex) - it now shows up on every category audited"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "One Way Clutch Bearings: retitle 'One Way Clutch Bearings by Boca Bearings :: Ceramic Bearing Specialists' to 'One-Way Clutch Bearings - Needle Roller, EWC, OWC & RCB | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/one-way-clutch-bearings",
+      "why": "Current title names no types or sizes and spends half its length on the brand suffix; buyers search 'one way needle bearing' and 'sprag/clutch bearing'."
+    },
+    {
+      "type": "fix",
+      "title": "One Way Clutch Bearings: canonical the /bearing-and-ball-types/ duplicate and ?sortby=/PageNum= URLs to the clean /bearingballtypes/one-way-clutch-bearings URL",
+      "url": "https://www.bocabearings.com/products/bearing-and-ball-types/one-way-clutch-bearings?ProductType=0&sortby=CustomField_Id&sortorder=desc",
+      "why": "Search index holds the sorted and duplicate-path versions instead of one clean category URL, splitting ranking signals."
+    },
+    {
+      "type": "fix",
+      "title": "EWC one-way clutch subcategory: merge 'EWC One Way Clutch Bearings (EWC)' and 'Regular One Way Clutch Bearings (EWC)' into one page and 301 the other",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/one-way-clutch-bearings/ewc-one-way-clutch-bearings-ewc?ProductType=0",
+      "why": "Two indexed pages with different names for the same EWC series compete with each other; title also repeats 'EWC' twice."
+    },
+    {
+      "type": "fix",
+      "title": "One-way clutch subcategory slugs: replace '(ewc)' and 'w--roller-ss-spring-fc' slugs with clean ones and spell out 'SS' and 'FC' in titles [check meaning of FC]",
+      "url": "https://www.bocabearings.com/products/bearing-and-ball-types/one-way-clutch-bearings/regular-one-way-clutch-w--roller-ss-spring-fc?ProductType=0",
+      "why": "Parentheses, double hyphens and internal abbreviations make URLs and titles hard to read and match no buyer search terms."
+    },
+    {
+      "type": "fix",
+      "title": "Balls: retitle 'Steel Balls, Ceramic, Glass & Plastic Bearing Balls by Boca Bearings :: Ceramic Bearing Specialists' to 'Loose Bearing Balls - Silicon Nitride Ceramic, Steel, Glass & Plastic | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/balls",
+      "why": "Puts 'loose bearing balls' and 'silicon nitride' (the ceramic ball term buyers search) up front and drops the long brand suffix."
+    },
+    {
+      "type": "fix",
+      "title": "Balls: canonical /products/bearing-and-ball-types/balls and ?ProductType=0 URLs to /products/bearingballtypes/balls",
+      "url": "https://www.bocabearings.com/products/bearing-and-ball-types/balls?ProductType=0",
+      "why": "Both paths are indexed with an identical title, so Google sees duplicate category pages."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic ball product title template: change '9/16 IN-C SI3N4 BALL GRADE 16 (1 PC) by Boca Bearings :: ...' to '9/16 in Silicon Nitride (Si3N4) Ceramic Ball, Grade 16 | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/9-16-in-c-si3n4-ball-grade-16-1-pc-14782",
+      "why": "All-caps internal codes ('IN-C', 'SI3N4') hide the words buyers search; the same template fix applies to every Si3N4 ball page."
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (Nov 23-Dec 22)",
+    "WebSearch (site-restricted to bocabearings.com)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for Balls and One Way Clutch pages; direct URL fetches were withdrawn for lack of approval (unattended run); curl blocked by proxy (403). pages_audited=0; no meta description, H1, alt-text, link or schema checks were possible.",
+    "All 7 fixes are based on indexed titles/URLs from WebSearch and HubSpot 30-day views, not page reads.",
+    "Page selection: skipped pages named in Dec 14-22 logs and cart/account pages; picked the next unaudited high-view category pages from HubSpot (Balls 197, One Way Clutch 135 views in 30 days).",
+    "Ask_JR returned no matching one-way clutch or loose-ball products, so no catalog specs were used.",
+    "Not Monday, so no weekly HubSpot numbers pulled.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+  ],
+  "ninetySynced": false
+}
