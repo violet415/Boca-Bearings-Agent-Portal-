@@ -77,5 +77,5 @@
     "Not Monday, so no weekly HubSpot numbers pulled.",
     "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
