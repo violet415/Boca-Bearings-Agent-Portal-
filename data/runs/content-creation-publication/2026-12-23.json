@@ -1,0 +1,60 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-23",
+  "ranAt": "2026-12-23T12:10:44Z",
+  "status": "ok",
+  "headline": "Buffer still has 0 posts sent or scheduled for Dec 21-27 (nothing sent since Dec 17); 3 drafts ready (Facebook reel anti-reverse clutch, LinkedIn silicon nitride loose balls, January newsletter 40th-anniversary section).",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 0
+  },
+  "weekToDate": {
+    "days_run": 3,
+    "drafts_ready": 8,
+    "posts_scheduled": 0
+  },
+  "needsViolet": [
+    "Queue gap: Facebook, LinkedIn and X have nothing scheduled on any business day Dec 23-30; only unscheduled Buffer drafts dated Dec 22 and Dec 29 exist, and nothing has been sent since Dec 17",
+    "Dec 22 Buffer drafts are now past due and still drafts (Facebook bicycle 'under the tree' expires after Christmas; X/LinkedIn 'article live' needs confirming). Redate or delete",
+    "Dec 29 Facebook year-end draft still says '10,000+ SKUs in stock'; the confirmed figure is 12,000 specialty SKUs. Fix before scheduling",
+    "LinkedIn loose-ball draft: Ask_JR returned no silicon nitride ball products, so sizes and grades are marked [check]. Confirm before use"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "Reel handle slipping backward? Check the one-way clutch (anti-reverse) bearing",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Loose silicon nitride ceramic balls for OEM builds and rebuilds",
+      "channel": "linkedin"
+    },
+    {
+      "type": "draft",
+      "title": "Newsletter section (January e-blast): Boca turns 40 in 2027, monthly 40th bag giveaway starts in February",
+      "channel": "newsletter"
+    },
+    {
+      "type": "queue",
+      "title": "Dec 21-27 (Mon-Sun): 0 sent or scheduled posts on all 6 channels. 3 unscheduled drafts dated Dec 22 (now past due) and 3 dated Dec 29 (Facebook, X, LinkedIn). Last sent post Dec 17."
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "data/runs/brand-listener/2026-12-23.json",
+    "data/runs/seo-coordinator/2026-12-23.json",
+    "Ask_JR catalog search",
+    "Canva design search",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ask_JR search for silicon nitride balls returned no products, so drafts use no part numbers and mark sizes/grades [check].",
+    "Wednesday: longer piece in rotation (Fri LinkedIn article, Mon blog outline) is a newsletter section. Not Monday, so no performance pull.",
+    "Past-due Buffer item count (39 on Dec 22) not recounted today."
+  ],
+  "ninetySynced": true
+}
