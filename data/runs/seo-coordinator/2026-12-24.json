@@ -1,0 +1,84 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-24",
+  "ranAt": "2026-12-24T11:48:21Z",
+  "status": "partial",
+  "headline": "Live pages still blocked, so 0 pages audited; 8 fixes for Angular Contact, ZrO2 full ceramic and Needle categories from search-index evidence, plus an open, tracked staging site (83 HubSpot views).",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 8
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "pages_audited": 0,
+    "fixes_proposed": 30
+  },
+  "needsViolet": [
+    "Live page audits still blocked: WebFetch gets a site-side client error on every bocabearings.com page (homepage and 3 category pages tried today). Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a firewall rule blocks Claude's fetcher",
+    "Ask Stepforth: is the staging site bocabearings-upgrade.mydwsite.com public and indexable? HubSpot counted 83 views on it in the last 30 days",
+    "Ask_JR name search again returned unrelated 7500-DLG parts for '7005AC', and a ballMaterial filter for zirconia returned nothing; dimension search (25x47x12) worked and was used for the ZrO2 spec check"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Staging site bocabearings-upgrade.mydwsite.com: password-protect or noindex it and remove the HubSpot tracking code",
+      "url": "https://bocabearings-upgrade.mydwsite.com/",
+      "why": "HubSpot logged 83 views on the staging host in the last 30 days; an open, tracked staging copy can be indexed as a duplicate of the whole site and skews page-view reports."
+    },
+    {
+      "type": "fix",
+      "title": "Angular Contact Bearings: retitle 'Angular Contact Bearings by Boca Bearings :: Ceramic Bearing Specialists' to 'Angular Contact Ball Bearings - Precision (GRW, HQW) & Ceramic Hybrid | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/angular-contact-bearings",
+      "why": "Current title names no series or materials and spends half its length on the brand suffix; the indexed subcategories (GRW, HQW precision, ceramic hybrid) are what buyers search."
+    },
+    {
+      "type": "fix",
+      "title": "Zirconia Oxide ZrO2 Series (radial, angular contact, double row): give each a unique title, e.g. 'Zirconia (ZrO2) Full Ceramic Radial Bearings', '...Angular Contact Bearings', '...Double Row Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/double-row-full-ceramic-bearings/zirconia-oxide-zro2-series",
+      "why": "Three different category pages are indexed with the identical title 'Zirconia Oxide ZrO2 Series by Boca Bearings', so Google can't tell them apart."
+    },
+    {
+      "type": "fix",
+      "title": "ZrO2 radial series: canonical the '/bearing-and-ball-types/.../zirconia-oxide-(zro2)-series' slug (with parentheses) and ?sortby= URLs to the clean /bearingballtypes/ URL",
+      "url": "https://www.bocabearings.com/products/bearing-and-ball-types/radial-full-ceramic-bearings/zirconia-oxide-(zro2)-series?ProductType=0",
+      "why": "The search index holds the parenthesis slug and sorted variants instead of one clean URL, splitting ranking signals for the series."
+    },
+    {
+      "type": "fix",
+      "title": "ZrO2 product descriptions: correct 'Full Compliment' to 'Full Complement', and resolve 6005 ZRO2 FC LD saying 'C3 Fit' while its catalog spec field says C0 [check]",
+      "url": "https://www.bocabearings.com/products/6005-zro2-fc-ld-9228",
+      "why": "Spelling error repeats on the series' product copy, and the fit in the copy disagrees with the catalog spec buyers filter by (per Ask_JR)."
+    },
+    {
+      "type": "fix",
+      "title": "ZrO2 series pages: add a 2-3 sentence answer block (what zirconia full ceramic bearings are, dry-running, up to 400 C working temp per catalog [check it holds for the whole series], corrosion resistance) plus a short FAQ with FAQPage schema",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-full-ceramic-bearings/zirconia-oxide-zro2-series",
+      "why": "No short quotable answer is visible in the indexed snippets; AI search engines cite pages that state material, temperature and use cases plainly."
+    },
+    {
+      "type": "fix",
+      "title": "Needle Bearings: retitle 'Needle Bearings by Boca Bearings :: Ceramic Bearing Specialists' to 'Needle Roller Bearings - Drawn Cup HK, Cam Followers, Needle Thrust | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/needle-bearings-common-sizes",
+      "why": "Puts the types buyers search (drawn cup, cam follower, needle thrust) in the title instead of the generic brand suffix; the URL's 'common sizes' wording matches no search term."
+    },
+    {
+      "type": "fix",
+      "title": "Needle Roller & Cage Type: give it a clean category URL under /needle-bearings-common-sizes/ and link it from the Needle Bearings page",
+      "url": "https://www.bocabearings.com/products?GroupID=L2-NDLROLCGTY&ProductType=0&searchSize=true&sortby=Name&sortorder=desc",
+      "why": "It is indexed only as a /products?GroupID=... parameter URL, which is fragile and won't rank for 'needle roller and cage'."
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (Nov 24-Dec 23 top pages)",
+    "WebSearch (site:bocabearings.com index results)",
+    "Ask_JR search_bearings_products",
+    "WebFetch (blocked)"
+  ],
+  "errors": [
+    "WebFetch failed with a site-side client error on https://www.bocabearings.com/ and all 3 target category pages; pages_audited is 0 because no live page could be read. Fixes are based on search-index titles/URLs, HubSpot analytics and Ask_JR catalog data.",
+    "Not a Monday, so no weekly HubSpot numbers pulled."
+  ],
+  "ninetySynced": false
+}

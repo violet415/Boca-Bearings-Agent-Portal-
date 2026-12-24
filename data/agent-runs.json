@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-24T11:14:00Z",
+  "updatedAt": "2026-12-24T11:48:21Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-24",
+      "ranAt": "2026-12-24T11:48:21Z",
+      "status": "partial",
+      "headline": "Live pages still blocked, so 0 pages audited; 8 fixes for Angular Contact, ZrO2 full ceramic and Needle categories from search-index evidence, plus an open, tracked staging site (83 HubSpot views).",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 0,
+        "fixes_proposed": 8
+      },
+      "weekToDate": {
+        "days_run": 4,
+        "pages_audited": 0,
+        "fixes_proposed": 30
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": false,
+      "file": "data/runs/seo-coordinator/2026-12-24.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",
