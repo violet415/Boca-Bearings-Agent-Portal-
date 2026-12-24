@@ -80,5 +80,5 @@
     "WebFetch failed with a site-side client error on https://www.bocabearings.com/ and all 3 target category pages; pages_audited is 0 because no live page could be read. Fixes are based on search-index titles/URLs, HubSpot analytics and Ask_JR catalog data.",
     "Not a Monday, so no weekly HubSpot numbers pulled."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
