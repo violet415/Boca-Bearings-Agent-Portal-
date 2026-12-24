@@ -1,0 +1,54 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-24",
+  "ranAt": "2026-12-24T12:10:29Z",
+  "status": "ok",
+  "headline": "4 posts went out natively on Dec 23 (Christmas closure on Facebook/LinkedIn, images on Facebook/X), but nothing is scheduled Dec 28-31; 2 drafts ready (Facebook RC 'new for Christmas' bearing upgrade, LinkedIn zirconia full ceramic bearings).",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 2,
+    "posts_scheduled": 4
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "drafts_ready": 10,
+    "posts_scheduled": 4
+  },
+  "needsViolet": [
+    "Queue gap: Facebook, LinkedIn and X have no scheduled posts on any business day Dec 28-31 (office reopens Mon Dec 28); Jan 1 may be a holiday [check]. Only unscheduled Buffer drafts exist for Dec 29 and Jan 5",
+    "Dec 22 Buffer drafts (Facebook bicycle 'under the tree', X/LinkedIn warehouse-automation 'article live') are past due and still drafts; redate or delete",
+    "Dec 29 Facebook year-end draft still says '10,000+ SKUs in stock'; confirmed figure is 12,000 specialty SKUs. Fix before scheduling",
+    "Jan 5 40th-anniversary drafts (X, LinkedIn) and reel-kit draft (Facebook) are still unscheduled drafts"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "New RC car under the tree? Make the bearings your first upgrade",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Zirconia (ZrO2) full ceramic bearings for dry-running, hot and corrosive applications",
+      "channel": "linkedin"
+    },
+    {
+      "type": "queue",
+      "title": "Dec 21-27 (Mon-Sun): 4 posts sent Dec 23 via native posting (Facebook x2, X, LinkedIn); 0 scheduled. Dec 28-Jan 5: 0 scheduled, 6 unscheduled drafts (Dec 29 x3, Jan 5 x3). 3 Dec 22 drafts past due."
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "data/runs/brand-listener/2026-12-24.json",
+    "data/runs/seo-coordinator/2026-12-24.json",
+    "Ask_JR catalog search",
+    "Canva design search",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Thursday: no longer piece in rotation, no Monday performance pull.",
+    "posts_scheduled now counts the 4 posts sent natively on Dec 23 (Buffer shows them as sent, via network); earlier logs this week showed 0 because they hadn't been posted yet."
+  ],
+  "ninetySynced": true
+}

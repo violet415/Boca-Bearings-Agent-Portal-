@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-24T11:48:21Z",
+  "updatedAt": "2026-12-24T12:10:29Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-24",
+      "ranAt": "2026-12-24T12:10:29Z",
+      "status": "ok",
+      "headline": "4 posts went out natively on Dec 23 (Christmas closure on Facebook/LinkedIn, images on Facebook/X), but nothing is scheduled Dec 28-31; 2 drafts ready (Facebook RC 'new for Christmas' bearing upgrade, LinkedIn zirconia full ceramic bearings).",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 2,
+        "posts_scheduled": 4
+      },
+      "weekToDate": {
+        "days_run": 4,
+        "drafts_ready": 10,
+        "posts_scheduled": 4
+      },
+      "needsVioletCount": 4,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-24.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
