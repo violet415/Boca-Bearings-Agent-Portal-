@@ -1,0 +1,51 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-24",
+  "ranAt": "2026-12-24T11:14:00Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Wed Dec 23; no notable new competitor moves surfaced.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Searches across the web, Reddit, YouTube, RC forums (RCTech, RC10Talk, RCTalk, RCUniverse) and fishing forums returned only older Boca threads, retailer and directory listings; nothing dated Dec 23-24.",
+      "url": null
+    },
+    {
+      "type": "note",
+      "title": "Directory check (not a new mention): a MapQuest listing for Boca Bearing in Boynton Beach shows a 'Closed' label; search shows an older address entry marked CLOSED. Possibly just hours or a stale listing; worth a look when convenient.",
+      "url": "https://www.mapquest.com/us/florida/boca-bearing-422997350"
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / Fast Eddy / CeramicSpeed / Bones / Enduro: only coupon-aggregator pages and older posts surfaced; nothing new dated Dec 23-24.",
+      "url": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "WebFetch",
+    "reddit.com",
+    "youtube.com",
+    "rctech.net",
+    "rcuniverse.com",
+    "bassresource.com",
+    "mapquest.com"
+  ],
+  "errors": [
+    "Coverage note: web search has no date filter and returned nothing dated Dec 23-24, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon/Google reviews.",
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": false
+}
