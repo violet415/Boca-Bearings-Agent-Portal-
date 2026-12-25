@@ -1,0 +1,82 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-25",
+  "ranAt": "2026-12-25T11:47:53Z",
+  "status": "partial",
+  "headline": "1 page audited (FR-008C-OS LD fishing reel kit, from a stored copy) with 6 fixes, plus 1 title fix for the Miniature Bearing Puller; live bocabearings.com reads still blocked.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 1,
+    "fixes_proposed": 7
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "pages_audited": 1,
+    "fixes_proposed": 37
+  },
+  "needsViolet": [
+    "Live page audits still blocked: WebFetch gets a site-side client error on bocabearings.com pages (About Us, Industrial, Miniature Bearing Puller, /parts/Bearing-Tool today) and the shell proxy refuses the host. Allow bocabearings.com in claude.ai Organization settings > Capabilities, and ask Stepforth/the site host whether a firewall or bot rule blocks Claude's fetcher",
+    "Ask Stepforth: can product pages output Product + AggregateRating JSON-LD from the existing on-site reviews (FR-008C-OS LD shows 103 reviews)?"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "#FR-008C-OS LD: retitle to 'FR-008C-OS LD Ceramic Hybrid Fishing Reel Bearing Kit, 3x10x4mm ABEC 7 | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/fr-008c-os-ld-17028",
+      "why": "Indexed title is only the part code plus the sitewide suffix; anglers search by 'ceramic reel bearing' and size, and this is the top-viewed product page (116 + 72 non-www views in 30 days)."
+    },
+    {
+      "type": "fix",
+      "title": "#FR-008C-OS LD: add a meta description naming the kit (2 ceramic hybrid SMR103C-2OS bearings, 3x10x4mm, ABEC 7, orange non-contact seals, lube dry)",
+      "url": "https://www.bocabearings.com/products/fr-008c-os-ld-17028",
+      "why": "No meta description came through in the page copy; specs confirmed in the Ask_JR catalog (440C stainless races, grade 5 Si3N4 balls)."
+    },
+    {
+      "type": "fix",
+      "title": "#FR-008C-OS LD: show bore x OD x width (3x10x4 mm) and ball material/grade in the description and spec block",
+      "url": "https://www.bocabearings.com/products/fr-008c-os-ld-17028",
+      "why": "The ~95-word description gives ABEC 7, ceramic balls and LD but no dimensions, the spec buyers search and match on."
+    },
+    {
+      "type": "fix",
+      "title": "#FR-008C-OS LD: add Product + AggregateRating schema using the page's 103 reviews (check page source first)",
+      "url": "https://www.bocabearings.com/products/fr-008c-os-ld-17028",
+      "why": "No JSON-LD seen in the page copy; review stars in results and a machine-readable rating help both Google and AI answers."
+    },
+    {
+      "type": "fix",
+      "title": "#FR-008C-OS LD: remove or fill the empty 'List Price:' label",
+      "url": "https://www.bocabearings.com/products/fr-008c-os-ld-17028",
+      "why": "The page copy shows 'List Price:' with no value, which looks broken to shoppers and to Merchant/AI crawlers."
+    },
+    {
+      "type": "fix",
+      "title": "#FR-008C-OS LD: canonical the ?ProductID=17028&feature=&make=&model= URLs to /products/fr-008c-os-ld-17028",
+      "url": "https://bocabearings.com/products?ProductID=17028&feature=CASTING+REEL&make=LEW%27S&model=CHILDRE+SPEED+%28SPOOL%29",
+      "why": "The reel-finder parameter URL is indexed with the same title, splitting signals for one product."
+    },
+    {
+      "type": "fix",
+      "title": "Miniature Bearing Puller - Full: retitle from all-caps 'MINIATURE BEARING PULLER - FULL' to 'Miniature Bearing Puller Tool (Full Kit) for RC & Reel Bearings | Boca Bearings' [check use cases]",
+      "url": "https://www.bocabearings.com/products/miniature-bearing-puller-full-i0002722",
+      "why": "106 views in 30 days; all-caps title with no use case is weak for 'bearing puller' searches. Page could not be read, so fit claims need a check."
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (TOTALS, 2026-11-25 to 2026-12-24)",
+    "WebSearch (bocabearings.com)",
+    "WebFetch stored copy of /products/fr-008c-os-ld-17028",
+    "Ask_JR catalog (SMR103C-2OS)"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for /about-us, /products/bearingapps/industrial, the Miniature Bearing Puller product and /parts/Bearing-Tool; direct fetches of /bearing-finder, /products/lubetoolsmore/tools and the FR-008C product URL from HubSpot were withdrawn for lack of approval (unattended run); curl blocked by proxy (403).",
+    "pages_audited=1: FR-008C-OS LD was read only from a WebFetch stored copy (date unknown), so the audit covered copy, specs and visible labels. Title tag, meta description, alt text and JSON-LD could not be confirmed from raw HTML; the title fix uses the search-index title.",
+    "Miniature Bearing Puller fix is based on its indexed title and HubSpot views, not a page read; not counted in pages_audited.",
+    "Page selection: skipped pages named in Dec 14-24 logs and cart/account/search pages; next unaudited high-view pages from HubSpot were /bearing-finder (234), /about-us (201), /products/lubetoolsmore/tools (115), FR-008C-OS LD (116) and Miniature Bearing Puller (106). Only FR-008C-OS LD could be read.",
+    "Ask_JR: the FR-008C-OS LD kit page names part SMR103C-2OS; catalog confirms 3x10x4 mm, 440C stainless, grade 5 Si3N4 balls, ABEC 7, orange non-contact seals.",
+    "Not Monday, so no weekly HubSpot/AEO numbers pulled.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+  ],
+  "ninetySynced": false
+}

@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-25T11:13:59Z",
+  "updatedAt": "2026-12-25T11:47:53Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-25",
+      "ranAt": "2026-12-25T11:47:53Z",
+      "status": "partial",
+      "headline": "1 page audited (FR-008C-OS LD fishing reel kit, from a stored copy) with 6 fixes, plus 1 title fix for the Miniature Bearing Puller; live bocabearings.com reads still blocked.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 1,
+        "fixes_proposed": 7
+      },
+      "weekToDate": {
+        "days_run": 5,
+        "pages_audited": 1,
+        "fixes_proposed": 37
+      },
+      "needsVioletCount": 2,
+      "ninetySynced": false,
+      "file": "data/runs/seo-coordinator/2026-12-25.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",
