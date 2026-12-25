@@ -76,7 +76,8 @@
     "Page selection: skipped pages named in Dec 14-24 logs and cart/account/search pages; next unaudited high-view pages from HubSpot were /bearing-finder (234), /about-us (201), /products/lubetoolsmore/tools (115), FR-008C-OS LD (116) and Miniature Bearing Puller (106). Only FR-008C-OS LD could be read.",
     "Ask_JR: the FR-008C-OS LD kit page names part SMR103C-2OS; catalog confirms 3x10x4 mm, 440C stainless, grade 5 Si3N4 balls, ABEC 7, orange non-contact seals.",
     "Not Monday, so no weekly HubSpot/AEO numbers pulled.",
-    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ninety: 3 scores written after the log was committed (WTD days_run 5, fixes 37, pages 1; period resolved to the week of Dec 21)."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
