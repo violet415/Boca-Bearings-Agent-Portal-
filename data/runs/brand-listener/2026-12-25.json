@@ -1,0 +1,46 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-25",
+  "ranAt": "2026-12-25T11:13:59Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Thu Dec 24; no notable new competitor moves surfaced (Christmas Day).",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Searches across the web, Reddit, YouTube, RC forums (RCTech, RCTalk, ArrmaForum) and fishing forums returned only older Boca threads, retailer listings and directory pages; nothing dated Dec 24-25.",
+      "url": null
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / Fast Eddy / CeramicSpeed / Bones / Enduro: only retailer, collection and marketplace pages surfaced; nothing new dated Dec 24-25.",
+      "url": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "bassresource.com",
+    "rctech.net",
+    "rctalk.com",
+    "arrmaforum.com",
+    "tacklewarehouse.com",
+    "vxb.com",
+    "ceramicspeed.com"
+  ],
+  "errors": [
+    "Coverage note: web search has no date filter and returned nothing dated Dec 24-25, so mentions_tracked=0 reflects what search could surface, not a full crawl of Reddit/YouTube/Amazon/Google reviews.",
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory."
+  ],
+  "ninetySynced": false
+}
