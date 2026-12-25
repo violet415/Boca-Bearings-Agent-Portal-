@@ -1,0 +1,59 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-25",
+  "ranAt": "2026-12-25T12:10:51Z",
+  "status": "ok",
+  "headline": "8 posts went out natively this week (Dec 23 closure notices, Dec 24 Santa post) but nothing is scheduled Dec 28-31; 3 drafts ready (Facebook ceramic reel kit, X back-in-office, LinkedIn article on spec'ing the lubricant).",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 8
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "drafts_ready": 13,
+    "posts_scheduled": 8
+  },
+  "needsViolet": [
+    "Queue gap: Facebook, LinkedIn and X have nothing scheduled Mon Dec 28-Thu Dec 31 (office reopens Dec 28); Jan 1 may be a holiday [check]. Only unscheduled drafts exist for Dec 29, Jan 5 and Jan 7",
+    "Dec 29 Facebook year-end draft still says '10,000+ SKUs in stock'; confirmed figure is 12,000 specialty SKUs. Fix before scheduling",
+    "Dec 22 Buffer drafts (Facebook bicycle 'under the tree', X/LinkedIn warehouse-automation article) are past due; redate or delete",
+    "Jan 5 (40th anniversary X/LinkedIn, Facebook reel) and Jan 7 (metrology case study X/LinkedIn, Facebook LBT bicycle) are still drafts, not scheduled"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "Top-viewed reel kit: ceramic hybrid orange-seal bearings (FR-008C-OS LD, 3x10x4mm)",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "We're back Monday: same-day shipping, no minimums, 12,000 specialty SKUs",
+      "channel": "twitter"
+    },
+    {
+      "type": "draft",
+      "title": "LinkedIn article: Put the lubricant in the spec, not just the bearing size",
+      "channel": "linkedin"
+    },
+    {
+      "type": "queue",
+      "title": "Dec 21-27 (Mon-Sun): 8 posts sent via native posting (Dec 23: Facebook x2, X, LinkedIn; Dec 24 evening: Facebook x2, X, LinkedIn); 0 scheduled. Dec 28-31: 0 scheduled; 3 unscheduled drafts Dec 29. Jan 5 x3 and Jan 7 x3 drafts unscheduled. 3 Dec 22 drafts past due."
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "data/runs/brand-listener/2026-12-25.json",
+    "data/runs/seo-coordinator/2026-12-25.json",
+    "Ask_JR catalog (SMR103C-2OS family)",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Friday rotation piece: LinkedIn article (Mon was blog outline, Wed newsletter section). Not Monday, so no performance pull.",
+    "Ask_JR has no record for kit part FR-008C-OS LD or the Miniature Bearing Puller; reel-kit facts come from the component bearing SMR103C-2OS (LD), kit contents per SEO log. No prices used.",
+    "Christmas Day: the office is closed, so drafts target Dec 28-30."
+  ],
+  "ninetySynced": true
+}
