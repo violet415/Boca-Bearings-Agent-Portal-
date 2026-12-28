@@ -75,7 +75,8 @@
     "Page selection: skipped pages named in Dec 14-25 logs and cart/account/search pages; /bearing-finder, /about-us and /lubetoolsmore/tools were tried and blocked on Dec 25, so today picked the next unaudited high-view pages from HubSpot (FR-028C-OS LD 117, Mini Full Ceramic Series 99, RC Helicopter 71 views in 30 days).",
     "Monday numbers: site views and submissions are a HubSpot TOTALS report for Dec 21-27 (Mon-Sun). HubSpot get_aeo_metrics failed (missing marketing.aeo.read permission), so AI search visibility is 'not available'.",
     "Ask_JR: name lookups for FR-028C-OS LD and mini full ceramic parts returned unrelated chrome-steel items, so no catalog specs were used; the FR-028C title fix carries [check] on fitment.",
-    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ninety: 3 scores written after the log was committed (WTD days_run 1, fixes 6, pages 0; period resolved to the week of Dec 28)."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
