@@ -1,0 +1,81 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-28",
+  "ranAt": "2026-12-28T11:53:12Z",
+  "status": "partial",
+  "headline": "Live pages still blocked, so 0 pages audited; 6 fixes for Mini Full Ceramic, RC Helicopter and the FR-028C-OS LD centerpin kit, led by duplicate-URL canonicals. Last week: 9,590 page views, 152 form submissions.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 6
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "pages_audited": 0,
+    "fixes_proposed": 6
+  },
+  "needsViolet": [
+    "Live page audits blocked for the 10th run: WebFetch gets a site-side client error on every bocabearings.com page, and unattended runs can't approve direct fetches. Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a firewall rule blocks Claude's fetcher",
+    "HubSpot AEO metrics still need the marketing.aeo.read permission: reconnect the HubSpot connector with that permission ticked (or ask a HubSpot admin to approve it)",
+    "Ask Stepforth: can the site platform canonicalize or block parameter URLs (ItemMakes/ItemModels/ProductType, make/model/feature, PageNum/loadResults) site-wide? Duplicate parameter URLs have shown up on almost every page checked since Dec 14"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Mini Full Ceramic Series: add a self-referencing canonical to the clean /bearingballtypes/ URL and noindex the /bearing-and-ball-types/ PageNum/loadResults/searchSize variants",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-full-ceramic-bearings/mini-full-ceramic-series",
+      "why": "The same category is indexed under two URL paths, one with pagination/search parameters, splitting ranking signals (99 views in 30 days)."
+    },
+    {
+      "type": "fix",
+      "title": "Mini Full Ceramic Series: retitle to 'Miniature Full Ceramic Bearings - Mini Series | Boca Bearings'",
+      "url": "https://www.bocabearings.com/products/bearingballtypes/radial-full-ceramic-bearings/mini-full-ceramic-series",
+      "why": "Indexed title leads with the internal series name 'Mini'; buyers search 'miniature full ceramic bearings'."
+    },
+    {
+      "type": "fix",
+      "title": "RC Helicopter Bearing Multi Packs: 301 the /bearing-applications/ path to /bearingapps/ (or canonical to it)",
+      "url": "https://www.bocabearings.com/products/bearingapps/rc-helicopter-bearings/rc-helicopter-bearing-multi-packs",
+      "why": "Both URL paths are indexed for the same multi-pack page, so they compete with each other."
+    },
+    {
+      "type": "fix",
+      "title": "RC Helicopter Bearings: canonical make/model filter URLs (ItemMakes, ItemModels, ProductType) to the clean www category page",
+      "url": "https://www.bocabearings.com/products/bearingapps/rc-helicopter-bearings",
+      "why": "A non-www filtered URL (Schluter/Robbe Eolo R22) is indexed in place of the main RC Helicopter page (71 views in 30 days)."
+    },
+    {
+      "type": "fix",
+      "title": "FR-028C-OS LD: canonical all ?make=&model=&feature= and /products?productid=17009 variants to /products/fr-028c-os-ld-17009",
+      "url": "https://www.bocabearings.com/products/fr-028c-os-ld-17009",
+      "why": "The kit is indexed under at least 3 URLs (www and non-www, fitment query strings), splitting signals for a top-40 page (117 views in 30 days)."
+    },
+    {
+      "type": "fix",
+      "title": "FR-028C-OS LD: retitle to 'Okuma Aventa Centerpin Reel Ceramic Bearing Kit (FR-028C-OS LD) | Boca Bearings' [check fitment list]",
+      "url": "https://www.bocabearings.com/products/fr-028c-os-ld-17009",
+      "why": "Indexed title is only '#FR-028C-OS LD'; search results tie the part to Okuma Aventa/Sheffield centerpin reels, which is what anglers search."
+    }
+  ],
+  "weeklyNumbers": {
+    "period": "2026-12-21 to 2026-12-27",
+    "sitePageViews": 9590,
+    "formSubmissions": 152,
+    "aiSearchVisibility": "not available"
+  },
+  "sources": [
+    "HubSpot get_content_analytics_report (Dec 21-27 totals; Nov 28-Dec 27 top pages)",
+    "WebSearch (site-restricted to bocabearings.com)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Live page reads failed: WebFetch got a site-side client_error for the FR-028C-OS LD, Mini Full Ceramic Series and RC Helicopter Multi Packs pages; direct fetches of the homepage and clean category/product URLs were withdrawn for lack of approval (unattended run). pages_audited=0; no meta description, H1, alt-text, link or schema checks were possible.",
+    "All 6 fixes are based on indexed titles/URLs from WebSearch and HubSpot 30-day views, not page reads.",
+    "Page selection: skipped pages named in Dec 14-25 logs and cart/account/search pages; /bearing-finder, /about-us and /lubetoolsmore/tools were tried and blocked on Dec 25, so today picked the next unaudited high-view pages from HubSpot (FR-028C-OS LD 117, Mini Full Ceramic Series 99, RC Helicopter 71 views in 30 days).",
+    "Monday numbers: site views and submissions are a HubSpot TOTALS report for Dec 21-27 (Mon-Sun). HubSpot get_aeo_metrics failed (missing marketing.aeo.read permission), so AI search visibility is 'not available'.",
+    "Ask_JR: name lookups for FR-028C-OS LD and mini full ceramic parts returned unrelated chrome-steel items, so no catalog specs were used; the FR-028C title fix carries [check] on fitment.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+  ],
+  "ninetySynced": false
+}
