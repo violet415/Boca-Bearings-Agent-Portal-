@@ -56,5 +56,5 @@
   "errors": [
     "Could not open vxb.com/blogs/news directly (fetch permission not available in an unattended run); VXB checked via search results only."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
