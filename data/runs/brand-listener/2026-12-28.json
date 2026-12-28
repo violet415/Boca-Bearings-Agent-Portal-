@@ -1,0 +1,60 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-28",
+  "ranAt": "2026-12-28T11:19:07Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Fri Dec 25. Week in review (Dec 21–25): 5 of 5 runs, 0 mentions on every channel, tone n/a; no notable competitor move. Suggested action: check Boca's MapQuest/directory listings that show 'Closed'.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "week-in-review",
+      "title": "Last week (Dec 21–25): 5 of 5 runs done. 0 new Boca mentions (Reddit 0, YouTube 0, forums 0, reviews 0, news 0), 0 negatives; second straight zero week. Overall tone: n/a; searches only surfaced older fishing-reel and RC forum threads, retailer and directory pages. Top competitor move: none notable over the holiday week (VXB's last new robotics/EV blog post was Dec 17). Suggested action: review Boca's MapQuest and other directory listings, one of which shows a 'Closed' label (flagged Dec 24), so searchers don't think the company is closed.",
+      "url": "https://www.mapquest.com/us/florida/boca-bearing-422997350",
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Searches across the web, Reddit, YouTube, RC forums (RCTech, RC10Talk, RCUniverse, ArrmaForum) and fishing forums returned only older Boca threads, retailer listings and Boca's own pages; nothing dated Dec 25–28.",
+      "url": null,
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Older Boca press release surfaced (not counted as new): stainless steel portfolio and corrosion-resistant hybrid/ceramic expansion, dated May 4, 2026.",
+      "url": "https://www.prweb.com/releases/boca-bearing-company-expands-stainless-steel-bearing-portfolio-and-advances-corrosion-resistant-hybridceramic-solutions-for-industrial-equipment-302759966.html",
+      "sentiment": null
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / Fast Eddy / CeramicSpeed / Bones / Enduro: only retailer, collection and 'best of' roundup pages surfaced; nothing new dated Dec 25–28.",
+      "url": null,
+      "sentiment": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "prweb.com",
+    "reddit.com",
+    "youtube.com",
+    "rctech.net",
+    "rc10talk.com",
+    "rcuniverse.com",
+    "arrmaforum.com",
+    "bassresource.com"
+  ],
+  "errors": [
+    "Could not open vxb.com/blogs/news directly (fetch permission not available in an unattended run); VXB checked via search results only."
+  ],
+  "ninetySynced": false
+}

@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-25T12:10:51Z",
+  "updatedAt": "2026-12-28T11:19:07Z",
   "runs": [
+    {
+      "seat": "brand-listener",
+      "seatName": "Brand Listener Agent",
+      "date": "2026-12-28",
+      "ranAt": "2026-12-28T11:19:07Z",
+      "status": "ok",
+      "headline": "No new Boca mentions since Fri Dec 25. Week in review (Dec 21–25): 5 of 5 runs, 0 mentions on every channel, tone n/a; no notable competitor move. Suggested action: check Boca's MapQuest/directory listings that show 'Closed'.",
+      "kpis": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "needsVioletCount": 0,
+      "ninetySynced": false,
+      "file": "data/runs/brand-listener/2026-12-28.json"
+    },
     {
       "seat": "content-creation-publication",
       "seatName": "Content Creation & Publication",
