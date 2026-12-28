@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-28T11:53:12Z",
+  "updatedAt": "2026-12-28T12:11:24Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-28",
+      "ranAt": "2026-12-28T12:11:24Z",
+      "status": "ok",
+      "headline": "Nothing is scheduled this week (0 posts Dec 28-Jan 3; the Dec 29 year-end posts are still drafts); 3 drafts ready. Last week: 10 posts, 49 reactions, Facebook Christmas posts led reach; December e-blast 16.7% open, 0.4% click.",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 0
+      },
+      "weekToDate": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 0
+      },
+      "needsVioletCount": 4,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-28.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",

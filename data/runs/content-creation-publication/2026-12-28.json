@@ -1,0 +1,63 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-28",
+  "ranAt": "2026-12-28T12:11:24Z",
+  "status": "ok",
+  "headline": "Nothing is scheduled this week (0 posts Dec 28-Jan 3; the Dec 29 year-end posts are still drafts); 3 drafts ready. Last week: 10 posts, 49 reactions, Facebook Christmas posts led reach; December e-blast 16.7% open, 0.4% click.",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 0
+  },
+  "weekToDate": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 0
+  },
+  "needsViolet": [
+    "Queue empty this week: 0 posts scheduled or sent Dec 28-Jan 3 on all 6 Buffer channels. The Dec 29 year-end posts (Facebook, X, LinkedIn) are drafts, so they won't go out unless scheduled. Jan 1 may be a holiday [check]",
+    "Dec 29 Facebook year-end draft still says '10,000+ SKUs in stock'; confirmed figure is 12,000 specialty SKUs. Fix before scheduling",
+    "Stale in Buffer: 3 Dec 22 drafts past due, and 18 error posts from Nov 4-16 (media URL not publicly accessible). Redate, fix or delete",
+    "Jan 5 (40th anniversary) and Jan 7 drafts, plus Tue/Thu drafts through Mar 30, are all unscheduled"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "New heli under the tree? RC helicopter bearings and multi-packs by make and model",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Planning 2027 builds? Miniature full ceramic bearings for no-lube, washdown and non-magnetic designs",
+      "channel": "linkedin, twitter"
+    },
+    {
+      "type": "draft",
+      "title": "Blog outline: Miniature full ceramic bearings - when to choose them over hybrids or steel",
+      "channel": "blog"
+    },
+    {
+      "type": "performance",
+      "title": "Dec 21-27: 10 Buffer posts sent (Facebook 5, LinkedIn 3, X 2), 49 reactions, 3 comments. Facebook Christmas posts drew 640 and 310 impressions; X posts under 20 impressions each. Latest HubSpot e-blast (sent in the Nov 28-Dec 27 window): ~11.2K delivered, 16.7% open, 0.44% click, 0.7% unsubscribe (bots excluded)."
+    },
+    {
+      "type": "queue",
+      "title": "Next 7 days: 0 scheduled on Facebook, LinkedIn, X, YouTube, Google Business, Mastodon. Facebook/LinkedIn/X empty Mon Dec 28-Fri Jan 1. Dec 29: 3 unscheduled drafts. 3 Dec 22 drafts past due; 18 Nov error posts."
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "HubSpot marketing email analytics",
+    "data/runs/brand-listener/2026-12-28.json",
+    "data/runs/seo-coordinator/2026-12-28.json",
+    "Canva (existing designs)",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ask_JR returned only chrome-steel items for full ceramic and miniature searches, so the drafts use no part numbers, specs or prices; sizes in the blog outline are marked [check].",
+    "Monday rotation piece: blog outline (Fri was LinkedIn article). Topic taken from today's SEO log (Mini Full Ceramic Series)."
+  ],
+  "ninetySynced": true
+}
