@@ -1,0 +1,76 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-29",
+  "ranAt": "2026-12-29T11:48:20Z",
+  "status": "partial",
+  "headline": "Read the Ceramic Bearing Guide (body copy only): a 2008 reprinted semiconductor article with no Boca links, FAQ, answer box or update date. 6 fixes, plus duplicate-URL canonicals for RC Brushless Motor and Ceramic Orange Seal ABEC 7.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 1,
+    "fixes_proposed": 6
+  },
+  "weekToDate": {
+    "days_run": 2,
+    "pages_audited": 1,
+    "fixes_proposed": 12
+  },
+  "needsViolet": [
+    "Live page reads still blocked (11th run): WebFetch gets a site-side client error on bocabearings.com product/category pages, and direct fetches need an approval no one can give in an unattended run. Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a firewall or bot rule blocks Claude's fetcher",
+    "Ask Stepforth: canonicalize or noindex parameter URLs site-wide (ItemMakes/ItemModels/ItemFeatures/loadseries, make/model/feature, ProductType). Today's two category pages show dozens of indexed filter variants each, on www and non-www",
+    "Ceramic Bearing Guide is a reprint of a 2008 Cerobear/Semiconductor International article: confirm Boca has reprint rights and decide whether to rewrite it in Boca's voice (it gets search traffic as a guide page)",
+    "HubSpot AEO metrics still need the marketing.aeo.read permission on the HubSpot connector"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Ceramic Bearing Guide: add a 40-60 word answer box at the top defining full ceramic vs ceramic hybrid bearings (ceramic rings and balls vs steel rings with ceramic balls) and when to choose each",
+      "url": "https://www.bocabearings.com/general/ceramic-bearing-guide",
+      "why": "The page opens with a generic sentence about 'process demands'; a short, quotable definition is what Google snippets and AI answers lift."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic Bearing Guide: add links to the Radial Full Ceramic and Ceramic Hybrid Series categories plus a 'Shop ceramic bearings / request a quote' call to action",
+      "url": "https://www.bocabearings.com/general/ceramic-bearing-guide",
+      "why": "The page has no product links or CTA, so guide traffic has no path to buy and passes no internal link value."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic Bearing Guide: rewrite or add a Boca intro and applications section (RC, fishing reel, bicycle, industrial) and label the rest as a reprint with a canonical/source credit",
+      "url": "https://www.bocabearings.com/general/ceramic-bearing-guide",
+      "why": "Body is a 2008 third-party article about semiconductor/vacuum uses; reprinted copy is duplicate content and misses what Boca buyers search."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic Bearing Guide: add an FAQ section (e.g. 'Are ceramic bearings worth it?', 'Hybrid vs full ceramic?', 'Do ceramic bearings need lube?') with FAQPage and Article schema, and a 'Last reviewed' date",
+      "url": "https://www.bocabearings.com/general/ceramic-bearing-guide",
+      "why": "No FAQ, no visible schema and only a 2008 date; freshness and Q&A structure help AI search citation."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic Bearing Guide: restore the missing material comparison table (Si3N4 vs ZrO2 vs bearing steel) as an HTML table [check values against catalog]",
+      "url": "https://www.bocabearings.com/general/ceramic-bearing-guide",
+      "why": "The text references a comparison table that isn't on the page; a real table is highly citable and fixes a broken reference."
+    },
+    {
+      "type": "fix",
+      "title": "RC Brushless Motor Bearings + Ceramic Orange Seal ABEC 7: canonical all ItemMakes/ItemModels/ItemFeatures/loadseries filter URLs and the /bearing-applications/ path to the clean /bearingapps/ www URL",
+      "url": "https://www.bocabearings.com/products/bearingapps/rc-brushless-motor-bearings",
+      "why": "Search shows many indexed filter and non-www variants of both pages (25k and 14k HubSpot views), splitting ranking signals; same fix applies at https://www.bocabearings.com/products/bearingapps/fishing-reel-bearings/manufacturer-model-by-series/ceramic-orange-seal-abec-7"
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (top pages by views)",
+    "WebSearch (restricted to bocabearings.com)",
+    "WebFetch (stored copy of /general/ceramic-bearing-guide)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Page selection: from HubSpot's top pages, skipped pages named in Dec 14-28 logs and cart/account/search pages. RC Brushless Motor Bearings (25,353 views) and Ceramic Orange Seal ABEC 7 (14,074 views) were picked but WebFetch got a site-side client_error, so they are not counted as audited; their fix comes from indexed URLs in WebSearch only. Ceramic Bearing Guide was substituted.",
+    "Ceramic Bearing Guide counted as 1 page audited, but only its body text was readable (stored copy): title tag, meta description, canonical, alt text, links and schema could not be checked.",
+    "HubSpot views are the report's default window (no date set); used only to rank pages, not reported as traffic.",
+    "Ask_JR: a ZrO2 ball-material lookup returned no products, so no catalog specs were used; the table fix carries [check].",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+  ],
+  "ninetySynced": false
+}

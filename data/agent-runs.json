@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-29T11:13:52Z",
+  "updatedAt": "2026-12-29T11:48:20Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-29",
+      "ranAt": "2026-12-29T11:48:20Z",
+      "status": "partial",
+      "headline": "Read the Ceramic Bearing Guide (body copy only): a 2008 reprinted semiconductor article with no Boca links, FAQ, answer box or update date. 6 fixes, plus duplicate-URL canonicals for RC Brushless Motor and Ceramic Orange Seal ABEC 7.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 1,
+        "fixes_proposed": 6
+      },
+      "weekToDate": {
+        "days_run": 2,
+        "pages_audited": 1,
+        "fixes_proposed": 12
+      },
+      "needsVioletCount": 4,
+      "ninetySynced": false,
+      "file": "data/runs/seo-coordinator/2026-12-29.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",
