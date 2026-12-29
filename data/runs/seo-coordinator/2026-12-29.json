@@ -70,7 +70,8 @@
     "Ceramic Bearing Guide counted as 1 page audited, but only its body text was readable (stored copy): title tag, meta description, canonical, alt text, links and schema could not be checked.",
     "HubSpot views are the report's default window (no date set); used only to rank pages, not reported as traffic.",
     "Ask_JR: a ZrO2 ball-material lookup returned no products, so no catalog specs were used; the table fix carries [check].",
-    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main)."
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ninety: 3 scores written after the log was committed (WTD days_run 2, fixes 12, pages 1; period resolved to the week of Dec 28)."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
