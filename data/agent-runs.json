@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-28T12:11:24Z",
+  "updatedAt": "2026-12-29T11:13:52Z",
   "runs": [
+    {
+      "seat": "brand-listener",
+      "seatName": "Brand Listener Agent",
+      "date": "2026-12-29",
+      "ranAt": "2026-12-29T11:13:52Z",
+      "status": "ok",
+      "headline": "No new Boca mentions since Mon Dec 28; no notable competitor move. Searches surfaced only older forum threads, retailer pages and past press releases.",
+      "kpis": {
+        "days_run": 1,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "weekToDate": {
+        "days_run": 2,
+        "mentions_tracked": 0,
+        "negative_mentions": 0
+      },
+      "needsVioletCount": 0,
+      "ninetySynced": true,
+      "file": "data/runs/brand-listener/2026-12-29.json"
+    },
     {
       "seat": "content-creation-publication",
       "seatName": "Content Creation & Publication",
@@ -49,7 +70,7 @@
       "date": "2026-12-28",
       "ranAt": "2026-12-28T11:19:07Z",
       "status": "ok",
-      "headline": "No new Boca mentions since Fri Dec 25. Week in review (Dec 21–25): 5 of 5 runs, 0 mentions on every channel, tone n/a; no notable competitor move. Suggested action: check Boca's MapQuest/directory listings that show 'Closed'.",
+      "headline": "No new Boca mentions since Fri Dec 25. Week in review (Dec 21\u201325): 5 of 5 runs, 0 mentions on every channel, tone n/a; no notable competitor move. Suggested action: check Boca's MapQuest/directory listings that show 'Closed'.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -364,7 +385,7 @@
       "date": "2026-12-21",
       "ranAt": "2026-12-21T11:14:09Z",
       "status": "ok",
-      "headline": "No new Boca mentions since Fri Dec 18. Week in review (Dec 14–18): 0 mentions on every channel, tone n/a; top competitor move: VXB's run of robotics/EV/drone bearing blog posts (Dec 9–17). Suggested action: publish a current robotics or automation bearing post so Boca shows up in that same conversation.",
+      "headline": "No new Boca mentions since Fri Dec 18. Week in review (Dec 14\u201318): 0 mentions on every channel, tone n/a; top competitor move: VXB's run of robotics/EV/drone bearing blog posts (Dec 9\u201317). Suggested action: publish a current robotics or automation bearing post so Boca shows up in that same conversation.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -427,7 +448,7 @@
       "date": "2026-12-18",
       "ranAt": "2026-12-18T11:14:09Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 17–18); no dated competitor moves surfaced. Week closes at 0 mentions, 0 negatives.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 17\u201318); no dated competitor moves surfaced. Week closes at 0 mentions, 0 negatives.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -490,7 +511,7 @@
       "date": "2026-12-17",
       "ranAt": "2026-12-17T11:14:27Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 16–17); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 16\u201317); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -553,7 +574,7 @@
       "date": "2026-12-16",
       "ranAt": "2026-12-16T11:13:52Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 15–16); no dated competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 15\u201316); no dated competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,
@@ -616,7 +637,7 @@
       "date": "2026-12-15",
       "ranAt": "2026-12-15T11:14:07Z",
       "status": "ok",
-      "headline": "No new Boca mentions found in the last 24h (Dec 14–15); no notable new competitor moves surfaced.",
+      "headline": "No new Boca mentions found in the last 24h (Dec 14\u201315); no notable new competitor moves surfaced.",
       "kpis": {
         "days_run": 1,
         "mentions_tracked": 0,

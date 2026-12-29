@@ -1,0 +1,51 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-29",
+  "ranAt": "2026-12-29T11:13:52Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Mon Dec 28; no notable competitor move. Searches surfaced only older forum threads, retailer pages and past press releases.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 2,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Web, Reddit, YouTube and RC-forum searches returned only Boca's own pages, retailer listings (Tackle Warehouse), older fishing/RC forum threads and directory pages; nothing dated Dec 28\u201329.",
+      "url": null,
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Older Boca press release surfaced (not counted as new): mounted units with solid lubrication, dated Sep 16, 2026.",
+      "url": "https://www.prweb.com/releases/boca-bearing-company-expands-mounted-unit-line-with-solid-lubrication-for-maintenance-free-performance-302880597.html",
+      "sentiment": null
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / Fast Eddy / CeramicSpeed / Bones / Enduro: only retailer, collection and roundup pages surfaced; a 'Best Skateboard Bearings (December 2026)' roundup ranks Bones, Bronson, Zealous and Oldboy (no Boca), but its content is dated Jul 20, 2026.",
+      "url": "https://www.narcosis-the-game.com/best-skateboard-bearings/",
+      "sentiment": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "bocabearings.com",
+    "prweb.com",
+    "tacklewarehouse.com",
+    "bassresource.com",
+    "rc10talk.com",
+    "redrc.net",
+    "narcosis-the-game.com"
+  ],
+  "errors": [],
+  "ninetySynced": true
+}
