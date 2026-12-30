@@ -1,0 +1,55 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-30",
+  "ranAt": "2026-12-30T11:14:05Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Tue Dec 29; no notable competitor move. Searches surfaced only older forum threads, directory listings and past press releases.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 3,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Web, Reddit, YouTube, RC-forum (RCTech, RCTalk, RC10Talk, ArrmaForum) and fishing-forum searches returned only Boca's own pages, retailer and directory listings, and older threads; nothing dated Dec 29-30.",
+      "url": null,
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Search for 'bocabearings.com' surfaced a 'bcabearings.com launched' article; it is about NTN's BCA brand (c. 2013), not Boca. Not counted.",
+      "url": "https://www.motioncontroltips.com/bcabearings-com-launched/",
+      "sentiment": null
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / Fast Eddy / CeramicSpeed / Bones / Enduro: only retailer and older news pages surfaced (e.g. Enduro MaxHit line, Aug 25, 2026); nothing new dated Dec 29-30.",
+      "url": "https://cyclingindustry.news/enduro-bearings-launches-new-maxhit-line/",
+      "sentiment": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "bocabearings.com",
+    "prweb.com",
+    "bassresource.com",
+    "rctech.net",
+    "rctalk.com",
+    "rc10talk.com",
+    "arrmaforum.com",
+    "motioncontroltips.com",
+    "cyclingindustry.news"
+  ],
+  "errors": [
+    "add_repo tool was not available in this run; used the repo already cloned in the workspace (push access worked via existing remote)."
+  ],
+  "ninetySynced": true
+}
