@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-30T11:14:05Z",
+  "updatedAt": "2026-12-30T11:48:10Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-30",
+      "ranAt": "2026-12-30T11:48:10Z",
+      "status": "partial",
+      "headline": "Audited 2 fishing-reel how-to guides (maintenance/installation and winterizing, body copy only): neither has product links, HowTo schema or an answer box, and the maintenance guide has a duplicate '-1' URL. 7 fixes.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 2,
+        "fixes_proposed": 7
+      },
+      "weekToDate": {
+        "days_run": 3,
+        "pages_audited": 3,
+        "fixes_proposed": 19
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/seo-coordinator/2026-12-30.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",

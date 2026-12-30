@@ -1,0 +1,82 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-30",
+  "ranAt": "2026-12-30T11:48:10Z",
+  "status": "partial",
+  "headline": "Audited 2 fishing-reel how-to guides (maintenance/installation and winterizing, body copy only): neither has product links, HowTo schema or an answer box, and the maintenance guide has a duplicate '-1' URL. 7 fixes.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 2,
+    "fixes_proposed": 7
+  },
+  "weekToDate": {
+    "days_run": 3,
+    "pages_audited": 3,
+    "fixes_proposed": 19
+  },
+  "needsViolet": [
+    "Live page reads still blocked (12th run): WebFetch gets a site-side client error on bocabearings.com pages (support/faq, bearing-engineering-guide failed today) and only stored body copy comes back for guides. Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a firewall or bot rule blocks Claude's fetcher",
+    "Ask Stepforth: strip tracking parameters (SLIPid, champclick, uid, rsc, sid, ts) from indexed product URLs and canonicalize them, e.g. FR-093C-OS LD; also 301 duplicate '-1' page copies (maintenance guide, stainless/ceramic hybrid series)",
+    "HubSpot AEO metrics still need the marketing.aeo.read permission on the HubSpot connector"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Fishing Reel Bearing Maintenance & Installation: 301 or canonical the duplicate '-1' URL to the indexed version",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/fishing-reel-bearing-maintenance-installation",
+      "why": "HubSpot shows a separate .../fishing-reel-bearing-maintenance-installation-1 page (5.7k views) while search indexes the non '-1' URL, so the same guide splits its ranking signals."
+    },
+    {
+      "type": "fix",
+      "title": "Fishing Reel Bearing Maintenance & Installation: break the 7 steps into numbered H2/H3 headings and add HowTo schema",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/fishing-reel-bearing-maintenance-installation",
+      "why": "The ~330-word guide reads as a single block of steps; numbered headings and HowTo markup are what Google rich results and AI answers pick up."
+    },
+    {
+      "type": "fix",
+      "title": "Fishing Reel Bearing Maintenance & Installation: add a 40-60 word answer box ('How do you clean and lube fishing reel bearings?') plus a short FAQ (how often, oil vs grease, removing orange seals)",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/fishing-reel-bearing-maintenance-installation",
+      "why": "Gives AI search a short, quotable answer; the page has the facts but no direct-answer opening."
+    },
+    {
+      "type": "fix",
+      "title": "Fishing Reel Bearing Maintenance & Installation: link the Installation Guide PDF, the fishing reel bearings category and Boca's reel oil/lube products where the copy says 'low-viscosity oil' [check which lube SKUs to name]",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/fishing-reel-bearing-maintenance-installation",
+      "why": "No product or internal links were found in the body copy, so readers who are about to re-lube or replace bearings have no path to buy."
+    },
+    {
+      "type": "fix",
+      "title": "5 Steps for Winterizing Your Reel: in Steps 3-4 (worn line roller/handle bearings) link to the reel model search and fishing reel bearings; in Step 5 link to drag grease/lube",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/5-steps-for-winterizing-your-reel",
+      "why": "The ~600-word post names no Boca products and has no links, even though it tells readers to replace worn bearings."
+    },
+    {
+      "type": "fix",
+      "title": "5 Steps for Winterizing Your Reel: add HowTo schema, a visible 'Last updated' date and a 2-sentence intro answering 'How do you winterize a fishing reel?'",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/5-steps-for-winterizing-your-reel",
+      "why": "Seasonal how-to with a clear 5-step structure; freshness date and markup help it surface each winter in snippets and AI answers."
+    },
+    {
+      "type": "fix",
+      "title": "FR-093C-OS LD (Abu Garcia Revo kit): canonical the product page to the clean URL and strip tracking params (SLIPid, champclick, uid, rsc, sid, ts) from indexed links",
+      "url": "https://www.bocabearings.com/products/fr-093c-os-ld-17386",
+      "why": "Search indexes a long tracking-parameter, non-www URL for this 13.7k-view product; it is too long to fetch and dilutes the canonical page."
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (top pages by views)",
+    "WebSearch (restricted to bocabearings.com)",
+    "WebFetch (stored copies of the two fishing-reel guides)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Page selection: from HubSpot's top 80 pages (default window), skipped pages named in the last 30 days of logs and cart/account/search pages. Support FAQ and FR-093C-OS LD were picked first; FAQ fetch got a site-side client_error and the FR-093C-OS LD indexed URL was too long to fetch, so neither is counted as audited. Bearing Engineering Guide also failed (client_error). The two fishing-reel guides were substituted.",
+    "Both guides counted as audited, but only body text was readable (stored copies): title tag, meta description, canonical, schema, links and alt text could not be checked, so the 'no links/schema' findings are from body copy only and should be confirmed on the live page.",
+    "Ask_JR: a name search for FR-093C-OS LD returned unrelated 7500-DLG bearings, so no catalog specs were used; the lube-link fix carries [check].",
+    "HubSpot views are the report's default window (no date set); used only to rank pages, not reported as traffic.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ninety: 3 week-to-date scores written (days_run 3, fixes 19, pages 3); period resolved to the week of Dec 28."
+  ],
+  "ninetySynced": true
+}
