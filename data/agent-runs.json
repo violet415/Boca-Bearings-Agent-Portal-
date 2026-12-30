@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-30T11:48:10Z",
+  "updatedAt": "2026-12-30T12:11:06Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-30",
+      "ranAt": "2026-12-30T12:11:06Z",
+      "status": "ok",
+      "headline": "Still nothing scheduled this week: 1 post sent (LinkedIn Dec 28); the Dec 29 year-end posts are past-due drafts and Facebook/LinkedIn/X are empty Dec 30-Jan 4. 3 drafts ready, incl. a 40th-anniversary newsletter section.",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 1
+      },
+      "weekToDate": {
+        "days_run": 3,
+        "drafts_ready": 8,
+        "posts_scheduled": 1
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-30.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",

@@ -1,0 +1,36 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-30",
+  "ranAt": "2026-12-30T12:11:06Z",
+  "status": "ok",
+  "headline": "Still nothing scheduled this week: 1 post sent (LinkedIn Dec 28); the Dec 29 year-end posts are past-due drafts and Facebook/LinkedIn/X are empty Dec 30-Jan 4. 3 drafts ready, incl. a 40th-anniversary newsletter section.",
+  "kpis": { "days_run": 1, "drafts_ready": 3, "posts_scheduled": 1 },
+  "weekToDate": { "days_run": 3, "drafts_ready": 8, "posts_scheduled": 1 },
+  "needsViolet": [
+    "The Dec 29 year-end posts (Facebook, X, LinkedIn) never went out; they are past-due drafts. Redate, repurpose for New Year's or delete. The Facebook one still says '10,000+ SKUs in stock' (confirmed figure: 12,000 specialty SKUs in catalog)",
+    "Facebook, LinkedIn and X have nothing scheduled Wed Dec 30-Mon Jan 4; the Jan 5 (40th anniversary) and Jan 7 posts are still drafts and won't go out unless scheduled. Jan 1 may be a holiday [check]",
+    "Today's Facebook draft (reel winterizing) and the Jan 5 Facebook draft are both fishing-reel posts; space them or swap one"
+  ],
+  "items": [
+    { "type": "draft", "title": "Before your reel goes in the closet: 5 quick winterizing checks", "channel": "facebook" },
+    { "type": "draft", "title": "Back from the holiday shutdown? Fast replacements, no minimums", "channel": "linkedin, twitter" },
+    { "type": "draft", "title": "Newsletter section: Boca turns 40 - what's coming in 2027", "channel": "newsletter" },
+    { "type": "queue", "title": "Dec 28-Jan 3: 1 sent (LinkedIn Dec 28), 0 scheduled on all 6 channels. 3 past-due Dec 29 drafts. Facebook/LinkedIn/X empty Dec 30, Dec 31, Jan 1, Jan 4. Jan 5 and Jan 7: 6 drafts, none scheduled. YouTube, Google Business, Mastodon: nothing queued." }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "data/runs/brand-listener/2026-12-30.json",
+    "data/runs/seo-coordinator/2026-12-30.json",
+    "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/5-steps-for-winterizing-your-reel",
+    "Canva (existing designs)",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Wednesday rotation piece: newsletter section (Mon was blog outline, Fri LinkedIn article). Not Monday, so no performance pull.",
+    "Drafts use no part numbers, specs or prices, so Ask_JR was not queried; 40th giveaway and Earth Day details are marked [check].",
+    "Buffer query covered due dates Dec 28-Jan 7; stale Oct-Nov drafts and error posts were not recounted today."
+  ],
+  "ninetySynced": true
+}
