@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-31T11:14:00Z",
+  "updatedAt": "2026-12-31T11:43:40Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2026-12-31",
+      "ranAt": "2026-12-31T11:43:40Z",
+      "status": "partial",
+      "headline": "Audited the High Speed Oil product page (8.8k views, body copy only): no schema despite 25 reviews, no viscosity spec, empty Downloads/Videos tabs, and 7+ /parts/ keyword pages competing for it. 7 fixes.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 1,
+        "fixes_proposed": 7
+      },
+      "weekToDate": {
+        "days_run": 4,
+        "pages_audited": 4,
+        "fixes_proposed": 26
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/seo-coordinator/2026-12-31.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",

@@ -1,0 +1,83 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2026-12-31",
+  "ranAt": "2026-12-31T11:43:40Z",
+  "status": "partial",
+  "headline": "Audited the High Speed Oil product page (8.8k views, body copy only): no schema despite 25 reviews, no viscosity spec, empty Downloads/Videos tabs, and 7+ /parts/ keyword pages competing for it. 7 fixes.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 1,
+    "fixes_proposed": 7
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "pages_audited": 4,
+    "fixes_proposed": 26
+  },
+  "needsViolet": [
+    "Live page reads still blocked (13th run): WebFetch got a site-side client_error on 6 of 7 bocabearings.com pages today (LBT Lightning Lube, Tools, Bike Bearing Installer, Bearing Soak, /parts/High-Speed-Oil). Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a bot rule blocks Claude's fetcher",
+    "Ask Stepforth: should the auto-generated /parts/<keyword> search pages (e.g. /parts/High-Speed-Oil, /parts/Oil, /parts/Lube) be noindexed? Search shows many of them outranking or duplicating real product pages",
+    "Product team: confirm High Speed Oil viscosity and base oil type for the spec table"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "High Speed Oil: add Product schema with Offer and AggregateRating (25 on-page reviews)",
+      "url": "https://www.bocabearings.com/products/high-speed-oil-13931",
+      "why": "The page has 25 reviews but no visible structured data; review stars and price in results lift click-through for a 8.8k-view product."
+    },
+    {
+      "type": "fix",
+      "title": "High Speed Oil: rewrite the all-caps H1/title to 'High Speed Bearing & Reel Oil - 15cc Needle Tip | Boca Bearings' with a 150-160 char meta description naming bearings, fishing reels and RC",
+      "url": "https://www.bocabearings.com/products/high-speed-oil-13931",
+      "why": "Current name 'HIGH SPEED OIL' carries no buyer keyword (bearing oil, reel oil); title tag/meta could not be read, so confirm on the live page."
+    },
+    {
+      "type": "fix",
+      "title": "High Speed Oil: add viscosity, base oil type and ceramic-bearing compatibility to the spec table [check values with product team]",
+      "url": "https://www.bocabearings.com/products/high-speed-oil-13931",
+      "why": "Specs list only 15cc, needle tip and -50F to +400F; viscosity is what buyers compare when choosing a bearing oil."
+    },
+    {
+      "type": "fix",
+      "title": "High Speed Oil: add a 40-60 word answer box ('What oil should I use on fishing reel and RC bearings?') plus a 3-question FAQ (how many drops, oil vs grease, safe on ceramic/orange seals) with FAQ schema",
+      "url": "https://www.bocabearings.com/products/high-speed-oil-13931",
+      "why": "Gives AI search a short, quotable answer; the description is two sentences with no direct-answer copy."
+    },
+    {
+      "type": "fix",
+      "title": "High Speed Oil: populate or hide the empty Downloads and Videos tabs (add the SDS/technical sheet if one exists)",
+      "url": "https://www.bocabearings.com/products/high-speed-oil-13931",
+      "why": "Empty tabs look unfinished to shoppers and give crawlers nothing; an SDS is a commonly searched document for lubricants."
+    },
+    {
+      "type": "fix",
+      "title": "High Speed Oil: add 'Pairs with' links to Bearing Soak, Reel Power and the fishing reel / ceramic hybrid bearing categories",
+      "url": "https://www.bocabearings.com/products/high-speed-oil-13931",
+      "why": "No internal links were found in the readable copy, and reviewers buy it for reels, RC engines and bike hubs."
+    },
+    {
+      "type": "fix",
+      "title": "/parts/ keyword pages: noindex or canonical /parts/High-Speed-Oil, /parts/Hi-Speed-Oil, /parts/Oil, /parts/Bearing-Oil, /parts/Lube-Oil to the High Speed Oil product or lube category",
+      "url": "https://www.bocabearings.com/parts/High-Speed-Oil",
+      "why": "Search returns 7+ auto-generated /parts/ search pages for 'Boca high speed oil' that compete with the real product page (seen in search results; page itself could not be fetched)."
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (top pages by views, sorted)",
+    "WebSearch (restricted to bocabearings.com)",
+    "WebFetch (stored copy of /products/high-speed-oil-13931)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Page selection: from HubSpot's top 80 pages (default 30-day window, sorted by views), skipped pages in the last 30 days of logs (incl. homepage Dec 14, previously blocked brushless/orange-seal/FAQ pages) and cart/account/search pages. Tried LBT Lightning Lube, Tools category, Bike Bearing Installer, Bearing Soak and /parts/High-Speed-Oil: all client_error, not counted.",
+    "High Speed Oil counted as 1 page audited, but only body text, specs and reviews were readable (stored copy): title tag, meta description, canonical, schema, links and alt text could not be checked; 'no schema/links' findings should be confirmed on the live page.",
+    "Price not visible in the stored copy; not reported.",
+    "Ask_JR: catalog search for 'HIGH SPEED OIL' returned unrelated 7500-DLG bearings (catalog covers bearings, not lubricants), so no catalog specs were used; viscosity fix carries [check].",
+    "HubSpot views used only to rank pages, not reported as traffic. Not Monday, so no weekly HubSpot/AEO pull.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Ninety: 3 week-to-date scores written before commit (days_run 4, fixes 26, pages 4); period resolved to the week of Dec 28."
+  ],
+  "ninetySynced": true
+}
