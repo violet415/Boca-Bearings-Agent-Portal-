@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-31T11:43:40Z",
+  "updatedAt": "2026-12-31T12:10:57Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2026-12-31",
+      "ranAt": "2026-12-31T12:10:57Z",
+      "status": "ok",
+      "headline": "4 posts went out this week (LinkedIn Dec 28 and Dec 30, 2 on Facebook Dec 30) but nothing is scheduled: Facebook/LinkedIn/X are empty Jan 1-Jan 6 except unscheduled Jan 5 drafts. 2 drafts ready.",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 2,
+        "posts_scheduled": 4
+      },
+      "weekToDate": {
+        "days_run": 4,
+        "drafts_ready": 10,
+        "posts_scheduled": 4
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2026-12-31.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",

@@ -1,0 +1,52 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2026-12-31",
+  "ranAt": "2026-12-31T12:10:57Z",
+  "status": "ok",
+  "headline": "4 posts went out this week (LinkedIn Dec 28 and Dec 30, 2 on Facebook Dec 30) but nothing is scheduled: Facebook/LinkedIn/X are empty Jan 1-Jan 6 except unscheduled Jan 5 drafts. 2 drafts ready.",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 2,
+    "posts_scheduled": 4
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "drafts_ready": 10,
+    "posts_scheduled": 4
+  },
+  "needsViolet": [
+    "Office-closure posts don't match: Facebook (Dec 30) says closed Thu Dec 31 & Fri Jan 1, LinkedIn (Dec 30) says closed Fri Jan 1 only. Correct whichever is wrong",
+    "0 posts scheduled for Jan 1-Jan 8: the Jan 5 and Jan 7 posts (40th anniversary, reel, CMM case study, LBT bike) are still drafts. Schedule them in Buffer if approved",
+    "3 Dec 29 year-end drafts are past due; delete or repurpose (the Facebook one also says '10,000+ SKUs', should be 12,000)"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "New year, smoother spin: High Speed Oil for RC, reels and bike hubs",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "Designing for axial load in 2027? Thrust bearings in chrome, stainless and ceramic",
+      "channel": "linkedin, twitter"
+    },
+    {
+      "type": "queue",
+      "title": "Dec 28-Jan 3: 4 sent (LinkedIn Dec 28, Facebook x2 Dec 30, LinkedIn Dec 30), 0 scheduled on all 6 channels. 3 past-due Dec 29 drafts. Facebook/LinkedIn/X: nothing scheduled Dec 31-Jan 6; Jan 5 and Jan 7 have 6 unscheduled drafts; Jan 1, Jan 4, Jan 6 have nothing at all. YouTube, Google Business, Mastodon: nothing queued."
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "Ask_JR search_bearings_products",
+    "data/runs/brand-listener/2026-12-31.json",
+    "data/runs/seo-coordinator/2026-12-31.json",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this run; used the repo already cloned in the workspace (origin main).",
+    "Thursday: no long-form piece (Mon/Wed/Fri only) and no performance pull (Mondays only).",
+    "Ask_JR has no thrust bearing results for a name search, so the thrust draft's range and link carry [check]; High Speed Oil temperature range taken from the SEO log's stored page copy, marked [check]."
+  ],
+  "ninetySynced": true
+}
