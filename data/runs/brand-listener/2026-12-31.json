@@ -1,0 +1,58 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2026-12-31",
+  "ranAt": "2026-12-31T11:14:00Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Wed Dec 30; no notable competitor move. Searches surfaced only older forum threads, retailer listings and past press releases.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 4,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Web, Reddit, YouTube, RC-forum (RCTech, RC10Talk, RCUniverse, RedRC, LiveRC) and fishing-forum searches returned only retailer listings (Amazon, Tackle Warehouse), older threads, directory pages and Boca's own pages; nothing dated Dec 30-31.",
+      "url": null,
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Older Boca press coverage surfaced (not counted as new): thrust bearing line expansion, Oct 21, 2025.",
+      "url": "https://www.roboticstomorrow.com/news/2025/10/21/boca-bearing-company-expands-thrust-bearing-line-with-chrome-stainless-and-advanced-ceramic-options/25701/",
+      "sentiment": null
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / Fast Eddy / CeramicSpeed / Bones / Enduro: only retailer, collection and older news pages surfaced (e.g. CeramicSpeed bottom bracket and coated-bearing features, Enduro MaxHit Aug 2026); nothing new dated Dec 30-31.",
+      "url": null,
+      "sentiment": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "amazon.com",
+    "tacklewarehouse.com",
+    "bassresource.com",
+    "rctech.net",
+    "rc10talk.com",
+    "rcuniverse.com",
+    "redrc.net",
+    "liverc.com",
+    "roboticstomorrow.com",
+    "prweb.com",
+    "bikeradar.com",
+    "cyclingindustry.news"
+  ],
+  "errors": [
+    "add_repo tool was not available in this run; used the repo already cloned in the workspace (push via existing remote)."
+  ],
+  "ninetySynced": false
+}
