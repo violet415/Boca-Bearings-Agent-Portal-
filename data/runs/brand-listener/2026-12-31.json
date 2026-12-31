@@ -54,5 +54,5 @@
   "errors": [
     "add_repo tool was not available in this run; used the repo already cloned in the workspace (push via existing remote)."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
