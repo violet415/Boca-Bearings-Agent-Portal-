@@ -1,0 +1,61 @@
+{
+  "seat": "brand-listener",
+  "seatName": "Brand Listener Agent",
+  "date": "2027-01-01",
+  "ranAt": "2027-01-01T11:14:06Z",
+  "status": "ok",
+  "headline": "No new Boca mentions since Thu Dec 31; no notable competitor move. Searches surfaced only older forum threads, directory listings and past press releases.",
+  "kpis": {
+    "days_run": 1,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "mentions_tracked": 0,
+    "negative_mentions": 0
+  },
+  "needsViolet": [],
+  "items": [
+    {
+      "type": "note",
+      "title": "Web, Reddit, YouTube, RC-forum (RCTech, RCTalk, RC10Talk, RCUniverse, ArrmaForum) and fishing-forum (BassResource, TigerDroppings) searches returned only Boca's own pages, retailer and directory listings, and older threads; nothing dated Dec 31-Jan 1.",
+      "url": null,
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Older Boca press release resurfaced via StreetInsider syndication (not counted as new): expanded machine tool bearing lineup, dated Mar 2, 2026.",
+      "url": "https://www.prweb.com/releases/boca-bearings-boosts-machine-tool-performance-with-expanded-industrial-lineup-302700985.html",
+      "sentiment": null
+    },
+    {
+      "type": "note",
+      "title": "Older fishing-forum thread (Dec 2020-Jul 2021) with skeptical replies about Boca reel bearings surfaced; not new, not counted.",
+      "url": "https://www.tigerdroppings.com/rant/outdoor/boca-bearings-sale/94196168/",
+      "sentiment": null
+    },
+    {
+      "type": "competitor",
+      "title": "VXB / SMB / Fast Eddy / CeramicSpeed / Bones / Enduro: only retailer, collection and older news pages surfaced (e.g. CeramicSpeed Protech coated bearings, Enduro Aug 2025 feature); nothing new dated Dec 31-Jan 1.",
+      "url": null,
+      "sentiment": null
+    }
+  ],
+  "sources": [
+    "WebSearch",
+    "WebFetch",
+    "rctech.net",
+    "rcuniverse.com",
+    "bassresource.com",
+    "tigerdroppings.com",
+    "prweb.com",
+    "streetinsider.com"
+  ],
+  "errors": [
+    "add_repo tool not available in this session; used the existing clone of violet415/boca-bearings-agent-portal- already in the workspace.",
+    "A domain-restricted WebSearch (reddit/youtube/rcgroups/endless-sphere) was rejected by the search proxy; covered with site:reddit.com and open queries instead.",
+    "StreetInsider page could not be fetched; checked the same release on prweb.com."
+  ],
+  "ninetySynced": false
+}
