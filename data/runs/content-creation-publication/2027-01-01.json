@@ -1,0 +1,57 @@
+{
+  "seat": "content-creation-publication",
+  "seatName": "Content Creation & Publication",
+  "date": "2027-01-01",
+  "ranAt": "2027-01-01T12:20:00Z",
+  "status": "ok",
+  "headline": "5 posts went out this week (goal met), but nothing is scheduled for Jan 4-8 on Facebook/LinkedIn/X: the Jan 5 and Jan 7 posts are still drafts. 3 drafts ready, incl. a LinkedIn article on C2/C0/C3 clearance.",
+  "kpis": {
+    "days_run": 1,
+    "drafts_ready": 3,
+    "posts_scheduled": 5
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "drafts_ready": 13,
+    "posts_scheduled": 5
+  },
+  "needsViolet": [
+    "0 posts scheduled Jan 4-Jan 8 on Facebook/LinkedIn/X: the 6 Jan 5 and Jan 7 posts (40th anniversary, reel kits, CMM case study, LBT bike) are still drafts in Buffer. Schedule them if approved; Jan 4, 6 and 8 have nothing",
+    "3 Dec 29 year-end drafts are past due; delete or repurpose (the Facebook one says '10,000+ SKUs', should be 12,000)"
+  ],
+  "items": [
+    {
+      "type": "draft",
+      "title": "New RC car over the holidays? Bearing kits to keep it fast in 2027",
+      "channel": "facebook"
+    },
+    {
+      "type": "draft",
+      "title": "C2, C0 or C3? Put internal clearance in the spec",
+      "channel": "linkedin, twitter"
+    },
+    {
+      "type": "draft",
+      "title": "LinkedIn article: Specifying internal radial clearance - when C2, C0 or C3 is the right call",
+      "channel": "linkedin"
+    },
+    {
+      "type": "queue",
+      "title": "Dec 28-Jan 3: 5 sent (LinkedIn Dec 28 and Dec 30, Facebook Dec 30 x2 and Dec 31 racer shoutout), 0 scheduled on all 6 channels. Jan 4-8: Facebook/LinkedIn/X have nothing scheduled; 6 unscheduled drafts on Jan 5 and Jan 7; Jan 4, 6, 8 empty. 3 past-due Dec 29 drafts. YouTube, Google Business, Mastodon: nothing queued."
+    }
+  ],
+  "sources": [
+    "Buffer (My Organization)",
+    "Ask_JR search_bearings_products",
+    "data/runs/brand-listener/2027-01-01.json",
+    "data/runs/seo-coordinator/2027-01-01.json",
+    "Violet's memory files (social rules, selling points, 40th anniversary, newsletter)"
+  ],
+  "errors": [
+    "add_repo tool was not available in this run; used the repo already cloned in the workspace (origin main).",
+    "Jan 1 is a holiday (office closed) but a scheduled weekday; ran as normal.",
+    "Friday: long-form piece in rotation is a LinkedIn article (blog Mon, newsletter Wed). Not Monday, so no performance pull.",
+    "Ask_JR name searches are unreliable (returned unrelated 7500-DLG parts); used attribute search (radialPlay C2/C3) to confirm clearance examples."
+  ],
+  "ninetySynced": true
+}

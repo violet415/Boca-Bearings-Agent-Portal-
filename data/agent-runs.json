@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2027-01-01T11:48:45Z",
+  "updatedAt": "2027-01-01T12:20:00Z",
   "runs": [
+    {
+      "seat": "content-creation-publication",
+      "seatName": "Content Creation & Publication",
+      "date": "2027-01-01",
+      "ranAt": "2027-01-01T12:20:00Z",
+      "status": "ok",
+      "headline": "5 posts went out this week (goal met), but nothing is scheduled for Jan 4-8 on Facebook/LinkedIn/X: the Jan 5 and Jan 7 posts are still drafts. 3 drafts ready, incl. a LinkedIn article on C2/C0/C3 clearance.",
+      "kpis": {
+        "days_run": 1,
+        "drafts_ready": 3,
+        "posts_scheduled": 5
+      },
+      "weekToDate": {
+        "days_run": 5,
+        "drafts_ready": 13,
+        "posts_scheduled": 5
+      },
+      "needsVioletCount": 2,
+      "ninetySynced": true,
+      "file": "data/runs/content-creation-publication/2027-01-01.json"
+    },
     {
       "seat": "seo-coordinator",
       "seatName": "SEO Coordinator",
