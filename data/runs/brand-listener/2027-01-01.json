@@ -57,5 +57,5 @@
     "A domain-restricted WebSearch (reddit/youtube/rcgroups/endless-sphere) was rejected by the search proxy; covered with site:reddit.com and open queries instead.",
     "StreetInsider page could not be fetched; checked the same release on prweb.com."
   ],
-  "ninetySynced": false
+  "ninetySynced": true
 }
