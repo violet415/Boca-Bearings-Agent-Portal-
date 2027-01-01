@@ -1,0 +1,83 @@
+{
+  "seat": "seo-coordinator",
+  "seatName": "SEO Coordinator",
+  "date": "2027-01-01",
+  "ranAt": "2027-01-01T11:48:45Z",
+  "status": "partial",
+  "headline": "Audited 2 reel-bearing articles (body copy only): 'Class In Session' has a dead part-2 link and no keyword title; 'Ceramic bearings worth the cost' has a blank brand list, typos and conflicting specs. 7 fixes.",
+  "kpis": {
+    "days_run": 1,
+    "pages_audited": 2,
+    "fixes_proposed": 7
+  },
+  "weekToDate": {
+    "days_run": 5,
+    "pages_audited": 6,
+    "fixes_proposed": 33
+  },
+  "needsViolet": [
+    "Live page reads still blocked (14th run): WebFetch got a site-side client_error on About Us, Do Boca Bearings Really Make a Difference, FR-029C-OS LD and the Reel Bearings 201 article. Allow bocabearings.com in claude.ai Organization settings > Capabilities and ask Stepforth/the site host whether a bot rule blocks Claude's fetcher",
+    "Ask Stepforth: both audited articles are republished from third-party sites (TackleTour, outdoorangling.com). Should they carry a canonical/attribution, or be rewritten as original Boca content?",
+    "Product team: confirm the ceramic weight (60% lighter vs 1/3) and full-ceramic max temperature (1800F) claims before the ceramic article is corrected"
+  ],
+  "items": [
+    {
+      "type": "fix",
+      "title": "Reel Bearings Class In Session: link the dead 'Reel Bearings 201 - Ready for bearing overload?' teaser to /fishing-reel-bearing-tips-advice/reel-bearings-ready-for-bearing-overload-article",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/reel-bearings-class-in-session-article",
+      "why": "The closing teaser has no link, so the two-part series is broken for readers and crawlers; the part-2 page exists in search results."
+    },
+    {
+      "type": "fix",
+      "title": "Reel Bearings Class In Session: retitle to 'Reel Bearings 101: How Fishing Reel Bearings Work (ABEC, Ceramic, Grease) | Boca Bearings' and write a 150-160 char meta description",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/reel-bearings-class-in-session-article",
+      "why": "Current name 'Reel Bearings Class In Session Article' has no buyer keyword; title/meta could not be read, so confirm on the live page."
+    },
+    {
+      "type": "fix",
+      "title": "Reel Bearings Class In Session: add a 40-60 word answer box ('Which reel bearings should I upgrade first?' - spool bearings, ABEC 5/7 ceramic hybrid, per the article) with links to the fishing reel bearings category and Ceramic Orange Seal ABEC 7 series",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/reel-bearings-class-in-session-article",
+      "why": "~2,000+ words with no direct answer or product links; a short quotable answer helps AI search and moves readers to product pages."
+    },
+    {
+      "type": "fix",
+      "title": "Reel Bearings Class In Session: add Article schema, author (ChuckE), date, and an 'originally published on TackleTour' credit; fix typos (dependant, insure)",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/reel-bearings-class-in-session-article",
+      "why": "No date or schema was found and the copy is syndicated, so attribution and structured data help search engines treat it as credible."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic bearings worth the extra cost: fill the empty brand list after 'including;' and fix typos (cermamic, 'Silicon Nitrate' to silicon nitride, 'be use to', 'i would')",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/ceramic-bearings-are-they-worth-the-extra-cost",
+      "why": "A visible blank and a wrong material name hurt trust on a ceramic-specialist site's core buying question."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic bearings worth the extra cost: reconcile conflicting weight claims (60% lighter vs 1/3 the weight) and the 1800F full-ceramic temperature claim against catalog specs [check]",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/ceramic-bearings-are-they-worth-the-extra-cost",
+      "why": "Contradictory numbers are what AI answers and skeptical buyers quote; specs must come from product data."
+    },
+    {
+      "type": "fix",
+      "title": "Ceramic bearings worth the extra cost: add a 40-60 word 'Are ceramic bearings worth it for fishing reels?' answer box, a 3-question FAQ with FAQ schema, an 'Updated 2027' note, and links to the Ceramic Orange Seal reel bearings",
+      "url": "https://www.bocabearings.com/fishing-reel-bearing-tips-advice/ceramic-bearings-are-they-worth-the-extra-cost",
+      "why": "High-intent question page dated 2012 with no headings, no short answer and no visible product links."
+    }
+  ],
+  "sources": [
+    "HubSpot get_content_analytics_report (top 100 pages by views, default 30-day window)",
+    "WebSearch (restricted to bocabearings.com)",
+    "WebFetch (stored copies of 2 articles)",
+    "Ask_JR search_bearings_products"
+  ],
+  "errors": [
+    "Page selection: from HubSpot's top 100 pages, skipped pages in the last 30 days of logs and cart/account/search pages. Tried About Us, Full Ceramic & Ceramic Hybrid guide, FR-029C-OS LD, Do Boca Bearings Really Make a Difference and Reel Bearings 201: all blocked (permission/client_error), not counted. The ceramic-worth-cost article was reached via search (not in the top-100 list).",
+    "Both pages counted as audited, but only body text was readable (stored copies): title tag, meta description, canonical, schema, link targets and alt text could not be checked; 'no schema/links' findings should be confirmed on the live page.",
+    "Ask_JR: name search for 'FR-008C-OS' returned unrelated 7500-DLG bearings, so no catalog specs were used; spec fix carries [check].",
+    "HubSpot views used only to rank pages, not reported as traffic. Not Monday, so no weekly HubSpot/AEO pull.",
+    "GitHub add_repo tool was not available in this session; used the repo already cloned in the working directory (origin main).",
+    "Jan 1 is a holiday but a scheduled weekday; ran as normal.",
+    "Ninety: 3 week-to-date scores written before commit (days_run 5, fixes 33, pages 6); period resolved to the week of Dec 28."
+  ],
+  "ninetySynced": true
+}

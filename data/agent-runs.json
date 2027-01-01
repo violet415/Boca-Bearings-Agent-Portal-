@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2027-01-01T11:14:06Z",
+  "updatedAt": "2027-01-01T11:48:45Z",
   "runs": [
+    {
+      "seat": "seo-coordinator",
+      "seatName": "SEO Coordinator",
+      "date": "2027-01-01",
+      "ranAt": "2027-01-01T11:48:45Z",
+      "status": "partial",
+      "headline": "Audited 2 reel-bearing articles (body copy only): 'Class In Session' has a dead part-2 link and no keyword title; 'Ceramic bearings worth the cost' has a blank brand list, typos and conflicting specs. 7 fixes.",
+      "kpis": {
+        "days_run": 1,
+        "pages_audited": 2,
+        "fixes_proposed": 7
+      },
+      "weekToDate": {
+        "days_run": 5,
+        "pages_audited": 6,
+        "fixes_proposed": 33
+      },
+      "needsVioletCount": 3,
+      "ninetySynced": true,
+      "file": "data/runs/seo-coordinator/2027-01-01.json"
+    },
     {
       "seat": "brand-listener",
       "seatName": "Brand Listener Agent",
